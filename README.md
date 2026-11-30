@@ -26,6 +26,8 @@
   <img src="assets/favoriot-logo.png" alt="FAVORIOT" title="FAVORIOT" height="30" />
   &nbsp;&nbsp;&nbsp;
   <a href="https://inotechstudio.com/"><img src="assets/inotech-logo.png" alt="Inotech Studio" title="Inotech Studio" height="45" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <img src="assets/persaka-logo.png" alt="PERSAKA — Persatuan Mahasiswa Sains Komputer" title="PERSAKA — Persatuan Mahasiswa Sains Komputer, UTM" height="35" />
 </p>
 
 ---
