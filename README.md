@@ -22,6 +22,8 @@
   <img src="assets/aws-academy-logo.png" alt="AWS Academy" title="AWS Academy" height="35" />
   &nbsp;&nbsp;&nbsp;
   <img src="assets/wysii-logo.png" alt="World Youth STEM Invention Innovation (WYSII)" title="World Youth STEM Invention Innovation (WYSII)" height="45" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="assets/favoriot-logo.png" alt="FAVORIOT" title="FAVORIOT" height="30" />
 </p>
 
 ---
