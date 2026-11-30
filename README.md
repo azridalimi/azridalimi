@@ -24,6 +24,8 @@
   <img src="assets/wysii-logo.png" alt="World Youth STEM Invention Innovation (WYSII)" title="World Youth STEM Invention Innovation (WYSII)" height="45" />
   &nbsp;&nbsp;&nbsp;
   <img src="assets/favoriot-logo.png" alt="FAVORIOT" title="FAVORIOT" height="30" />
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://inotechstudio.com/"><img src="assets/inotech-logo.png" alt="Inotech Studio" title="Inotech Studio" height="45" /></a>
 </p>
 
 ---
