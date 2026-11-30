@@ -20,6 +20,8 @@
   <img src="assets/myso-logo.jpg" alt="Malaysia Young Scientists Organisation (MYSO)" title="Malaysia Young Scientists Organisation (MYSO)" height="55" />
   &nbsp;&nbsp;&nbsp;
   <img src="assets/aws-academy-logo.png" alt="AWS Academy" title="AWS Academy" height="35" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="assets/wysii-logo.png" alt="World Youth STEM Invention Innovation (WYSII)" title="World Youth STEM Invention Innovation (WYSII)" height="45" />
 </p>
 
 ---
