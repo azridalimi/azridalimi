@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Muhammad Azri</h1>
-<h3 align="center">University student learning programming, computer systems and data engineering</h3>
+<h3 align="center">Computer Science Student @ UTM | Aspiring Data Engineer | STEM Innovator & Co-Creator of AEROVISION SMART FARMING</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/muhammad-azri-224b6241a/">
@@ -8,17 +8,48 @@
   <a href="https://github.com/azridalimi">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
+  <img src="https://img.shields.io/badge/📍_Selangor,_Malaysia-555555?style=for-the-badge" alt="Location" />
 </p>
 
 ---
 
-### 🙋 About me
+### 🙋 About Me
 
-- 🎓 University student in computing
-- 💻 Writing C++ programs and lab exercises
-- 🔌 Building combinational circuits in Computer System & Organisation
-- 📊 Working on group projects in Data Engineering Ecosystem
-- 🌱 Currently learning: C++, Discrete Structures, Git & GitHub
+- 🎓 Studying **Bachelor of Computer Science (Data Engineering) with Honours** at **Universiti Teknologi Malaysia (UTM)**
+- 🏅 **MNRB Scholarship Fund** recipient (MNRB Holdings Berhad)
+- 🌾 Co-creator of **AEROVISION SMART FARMING**, an IoT smart-farming innovation
+- 📊 Aspiring **Data Engineer**, interested in data pipelines, visualization and cloud computing
+- 🤝 Committee Member at **Inotech Studio Community**, member of **PERSAKA** and **FAVORIOT**
+
+### 🎓 Education
+
+| Institution | Programme | Period |
+|---|---|---|
+| **Universiti Teknologi Malaysia** | Bachelor in Computer Science (Data Engineering) with Honours | Oct 2026 – Present |
+| **Kolej Matrikulasi Perak** | Matriculation, Computer Science — **CGPA 4.00** | Jun 2025 – Apr 2026 |
+
+> At matriculation I was a **PAL Leader (Supremo Mathematic)**. I ran peer-to-peer learning sessions in Mathematics and STEM subjects and helped classmates work through complex analytical problems.
+
+### 💼 Experience & Involvement
+
+- **Committee Member**, Inotech Studio Community *(Nov 2026 – Present, Remote)*
+- **Member**, FAVORIOT *(Nov 2026 – Present)*
+- **Student Member**, Persatuan Mahasiswa Sains Komputer (PERSAKA), UTM *(Nov 2026 – Present)*
+- **Scholar**, MNRB Group *(Jun 2025 – Present)*
+
+### 🧠 Skills
+
+<p>
+  <img src="https://img.shields.io/badge/Data_Engineering-4B32C3?style=flat-square" />
+  <img src="https://img.shields.io/badge/Data_Visualization-F2994A?style=flat-square" />
+  <img src="https://img.shields.io/badge/Cloud_Computing-2D9CDB?style=flat-square" />
+  <img src="https://img.shields.io/badge/IoT_/_Smart_Technologies-27AE60?style=flat-square" />
+  <img src="https://img.shields.io/badge/Smart_Farming-6FCF97?style=flat-square" />
+  <img src="https://img.shields.io/badge/Research_&_Development-9B51E0?style=flat-square" />
+  <img src="https://img.shields.io/badge/Problem_Solving-EB5757?style=flat-square" />
+  <img src="https://img.shields.io/badge/Presentation_&_Pitching-F2C94C?style=flat-square" />
+  <img src="https://img.shields.io/badge/IP_/_Copyright_Management-828282?style=flat-square" />
+</p>
 
 ### 🛠️ Languages & Tools
 
@@ -26,16 +57,18 @@
   <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
+  <img src="https://img.shields.io/badge/Replit-F26207?style=flat-square&logo=replit&logoColor=white" alt="Replit" />
+  <img src="https://img.shields.io/badge/Adobe_Express-FF0000?style=flat-square&logo=adobe&logoColor=white" alt="Adobe Express" />
 </p>
 
 ### 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=azridalimi&show_icons=true&theme=default" alt="GitHub stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=azridalimi&show_icons=true" alt="GitHub stats" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=azridalimi&layout=compact" alt="Top languages" height="165" />
 </p>
 
-### 📫 Reach me
+### 📫 Connect With Me
 
-Connect with me on [LinkedIn](https://www.linkedin.com/in/muhammad-azri-224b6241a/).
+Let's connect on [LinkedIn](https://www.linkedin.com/in/muhammad-azri-224b6241a/)!
