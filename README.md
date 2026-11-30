@@ -44,7 +44,7 @@
 
 | Project | Description | Link |
 |---|---|---|
-| 🌫️ **HazeShield** | Compact IoT air purifier prototype with real-time PM2.5, temperature & humidity monitoring and automatic fan control | [Website](https://azridalimi.github.io/hazeshield-website/) |
+| 🌫️ **HazeShield Indoor Farm** | Smart air filtration & environmental monitoring system that protects indoor crops from transboundary haze (PM2.5). Team Verdanex entry for the **Global Sustainability Challenge 2026 (GSC26)** | [Website](https://azridalimi.github.io/hazeshield-website/) |
 
 <p align="center">
   <img src="assets/verdanex-logo.png" alt="VERDANEX logo" width="180" />
@@ -52,7 +52,23 @@
   <sub><b>VERDANEX</b> · <i>Innovating Today, Greening Tomorrow.</i></sub>
 </p>
 
-#### 🌫️ HazeShield — *Breathe Cleaner, Live Greener*
+#### 🌫️ HazeShield Indoor Farm — *Breathe Cleaner, Live Greener*
+
+> **A Smart Air Filtration and Environmental Monitoring System for Indoor Plants**
+>
+> 🏆 Global Sustainability Challenge 2026 (GSC26) · 👥 Team **Verdanex**, Universiti Teknologi Malaysia
+> 🏷️ Green Technology Innovation & Smart Agriculture · IoT, Air Quality Monitoring & Controlled Agriculture
+
+**The problem:** In October 2026, transboundary haze from forest and peatland fires in Sumatra and Kalimantan pushed the Air Pollution Index (API) to unhealthy levels in 38 areas of Peninsular Malaysia. Haze cuts the sunlight plants need for photosynthesis, and fine PM2.5 particles settle on leaves. Farmers reported slower growth and lower vegetable yields.
+
+**The idea:** An indoor growing space where an ESP32 reads PM2.5, temperature and humidity sensors, then switches a fan that pushes air through a particle filter back to the plants. Every sensor reading is logged.
+
+**How we'll test it:** a leafy crop such as lettuce, grown under three conditions:
+1. No air filter
+2. Filter with a fixed-speed fan (manual control)
+3. Filter with an automatic fan triggered by the sensors
+
+We'll compare **PM2.5 levels, energy use, temperature, humidity, plant height and leaf count** to see whether the filtration is worth its cost. The estimated component cost is **~RM435**.
 
 <p align="center">
   <a href="https://azridalimi.github.io/hazeshield-website/">
