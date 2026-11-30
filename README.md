@@ -40,6 +40,12 @@
 - **Student Member**, Persatuan Mahasiswa Sains Komputer (PERSAKA), UTM *(Nov 2026 – Present)*
 - **Scholar**, MNRB Group *(Jun 2025 – Present)*
 
+### 🚀 Projects
+
+| Project | Description | Link |
+|---|---|---|
+| 🌫️ **HazeShield** | Concept project on how haze and air pollution affect plants and farming, using IoT sensors for environmental monitoring and controlled cultivation | [Website](https://azridalimi.github.io/hazeshield-website/) |
+
 ### 🧠 Skills
 
 <p>
