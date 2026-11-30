@@ -146,7 +146,10 @@ We'll compare **PM2.5 levels, energy use, temperature, humidity, plant height an
 ### 📊 Contribution Activity Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=azridalimi&theme=github-compact&hide_border=true&area=true" alt="Contribution activity graph" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/azridalimi/azridalimi/output/github-contribution-grid-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/azridalimi/azridalimi/output/github-contribution-grid-snake.svg" alt="Contribution activity graph" width="100%" />
+  </picture>
 </p>
 
 ### ⚡ Activity Log
