@@ -123,6 +123,23 @@ We'll compare **PM2.5 levels, energy use, temperature, humidity, plant height an
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=azridalimi&layout=compact" alt="Top languages" height="165" />
 </p>
 
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=azridalimi" alt="GitHub streak" />
+</p>
+
+### 📊 Contribution Activity Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=azridalimi&theme=github-compact&hide_border=true&area=true" alt="Contribution activity graph" width="100%" />
+</p>
+
+### ⚡ Activity Log
+
+<!--START_SECTION:activity-->
+<!--END_SECTION:activity-->
+
+<sub>🔄 This log updates automatically every 6 hours from my public GitHub activity.</sub>
+
 ### 📫 Connect With Me
 
 - 🌐 e-Portfolio: [azridalimi.github.io](https://azridalimi.github.io/)
