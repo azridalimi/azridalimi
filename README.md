@@ -63,6 +63,7 @@
 | 🌫️ **HazeShield Indoor Farm** | Smart air filtration & environmental monitoring system that protects indoor crops from transboundary haze (PM2.5). Team Verdanex entry for the **Global Sustainability Challenge 2026 (GSC26)** | [Website](https://azridalimi.github.io/hazeshield-website/) |
 | 🖨️ **Campus Print Shop Bill Calculator** | C++ group assignment for SCSE1013 Fundamental Programming Concepts, built with team **Kumpulun Enterprise**. I wrote the IPO (Input–Process–Output) table; teammates handled the pseudocode and flowchart | [Google Drive](https://drive.google.com/drive/folders/1y_1XJ5LJDWUpNqsBBFU08D_w8spSWEp-) |
 | 🗂️ **Perak Smart Attendance System (PSAS)** | Web-based attendance system for the Perak Inter-School Innovation Competition that replaces paper sign-in sheets. Has sign up / login, data import, participant search and printable reports (March attendance, male & female counts). Built with **PHP + MySQL (XAMPP)** using an iterative SDLC. Solo project for Database 2 (CD125), Kolej Matrikulasi Perak | — |
+| 🌱 **AV-INOFARMING (AeroVision)** | AI-integrated vertical aeroponic farm with sustainable CO₂ enrichment from yeast fermentation. Uses ESP32 + SCD40 sensors, IoT dashboard and an AI chatbot. Team **INOTECH** entry for **PPIPK 2025** | [Details](#-av-inofarming--ai-integrated-vertical-aeroponic-farming) |
 
 <p align="center">
   <img src="assets/verdanex-logo.png" alt="VERDANEX logo" width="180" />
@@ -103,6 +104,33 @@ We'll compare **PM2.5 levels, energy use, temperature, humidity, plant height an
 - ⚡ **Energy-efficient**, compact design (Ø100 mm × 200 mm)
 
 **Hardware:** `ESP32-S3` · `PMS5003` · `DHT22` · `12V Fan` · `HEPA Filter`
+
+#### 🌱 AV-INOFARMING — AI-Integrated Vertical Aeroponic Farming
+
+> **with Sustainable CO₂ Enrichment**
+>
+> 🏆 PPIPK 2025 · 👥 Team **INOTECH** · 🏷️ Physical Product / Digital Integration
+
+<p align="center">
+  <img src="assets/av-inofarming-prototype.jpg" alt="AV-INOFARMING prototype" height="320" />
+  &nbsp;
+  <img src="assets/av-inofarming-design.jpg" alt="AV-INOFARMING SketchUp design: CO2 dispenser, fan and aeroponic tower" height="320" />
+</p>
+
+**The problem:** Malaysia imports around 40% of its leafy greens, farmland is limited, and normal air (~400 ppm CO₂) limits how fast C₃ crops can photosynthesise.
+
+**The idea:** a vertical **aeroponic tower** that mists nutrients onto plant roots. A **yeast + sugar fermentation feeder** raises CO₂ to **700–1200 ppm**, and the ethanol by-product is diluted into a foliar spray, so nothing goes to waste.
+
+**How it works**
+- 🧠 **ESP32** microcontroller controls the whole system
+- 🌡️ **SCD40** sensors measure CO₂, temperature and humidity; **ultrasonic** sensors check the water level
+- 💧 **Mist nozzles** deliver nutrients; **UV LEDs** support photosynthesis; a **fan** circulates air
+- ☁️ **IoT + AI dashboard** stores data in the cloud, shows it live and automatically adjusts CO₂, humidity, temperature and misting cycles
+- 🤖 **AI chatbot** gives users real-time support
+
+**Why it matters:** research cited in the report shows CO₂ enrichment can raise C₃ crop yields by 40–100%, and aeroponics uses up to 95% less water than soil farming. The project supports **SDG 2** (Zero Hunger), **SDG 9** (Industry & Innovation) and **SDG 13** (Climate Action).
+
+**Hardware:** `ESP32` · `SCD40` · `Ultrasonic Sensor` · `Mist Nozzles` · `UV LEDs` · `CO₂ Fermentation Feeder`
 
 ### 🧠 Skills
 
