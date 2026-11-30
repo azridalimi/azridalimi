@@ -45,6 +45,7 @@
 | Project | Description | Link |
 |---|---|---|
 | 🌫️ **HazeShield Indoor Farm** | Smart air filtration & environmental monitoring system that protects indoor crops from transboundary haze (PM2.5). Team Verdanex entry for the **Global Sustainability Challenge 2026 (GSC26)** | [Website](https://azridalimi.github.io/hazeshield-website/) |
+| 🖨️ **Campus Print Shop Bill Calculator** | C++ group assignment for SCSE1013 Fundamental Programming Concepts, built with team **Kumpulun Enterprise**. I wrote the IPO (Input–Process–Output) table; teammates handled the pseudocode and flowchart | [Google Drive](https://drive.google.com/drive/folders/1y_1XJ5LJDWUpNqsBBFU08D_w8spSWEp-) |
 
 <p align="center">
   <img src="assets/verdanex-logo.png" alt="VERDANEX logo" width="180" />
