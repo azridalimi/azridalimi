@@ -8,6 +8,9 @@
   <a href="https://github.com/azridalimi">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
+  <a href="https://azridalimi.github.io/">
+    <img src="https://img.shields.io/badge/e--Portfolio-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white" alt="e-Portfolio" />
+  </a>
   <img src="https://img.shields.io/badge/📍_Selangor,_Malaysia-555555?style=for-the-badge" alt="Location" />
 </p>
 
@@ -71,4 +74,7 @@
 
 ### 📫 Connect With Me
 
-Let's connect on [LinkedIn](https://www.linkedin.com/in/muhammad-azri-224b6241a/)!
+- 🌐 e-Portfolio: [azridalimi.github.io](https://azridalimi.github.io/)
+- 💼 LinkedIn: [muhammad-azri-224b6241a](https://www.linkedin.com/in/muhammad-azri-224b6241a/)
+
+Let's connect!
