@@ -146,7 +146,7 @@ We'll compare **PM2.5 levels, energy use, temperature, humidity, plant height an
 
 ### 📫 Connect With Me
 
-- 🌐 e-Portfolio: [azridalimi.github.io](https://azridalimi.github.io/)
+- 🌐 e-Portfolio: [azridalimi.github.io](https://azridalimi.github.io/) · [📒 Activity Log](https://github.com/azridalimi/azridalimi.github.io/blob/main/ACTIVITY_LOG.md)
 - 💼 LinkedIn: [muhammad-azri-224b6241a](https://www.linkedin.com/in/muhammad-azri-224b6241a/)
 
 Let's connect!
