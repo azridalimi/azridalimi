@@ -44,7 +44,25 @@
 
 | Project | Description | Link |
 |---|---|---|
-| 🌫️ **HazeShield** | Concept project on how haze and air pollution affect plants and farming, using IoT sensors for environmental monitoring and controlled cultivation | [Website](https://azridalimi.github.io/hazeshield-website/) |
+| 🌫️ **HazeShield** | Compact IoT air purifier prototype with real-time PM2.5, temperature & humidity monitoring and automatic fan control | [Website](https://azridalimi.github.io/hazeshield-website/) |
+
+#### 🌫️ HazeShield — *Breathe Cleaner, Live Greener*
+
+<p align="center">
+  <a href="https://azridalimi.github.io/hazeshield-website/">
+    <img src="assets/hazeshield-prototype.png" alt="HazeShield prototype" width="600" />
+  </a>
+</p>
+
+**Prototype features**
+- 🟢 **PM2.5 monitoring** with a PMS5003 sensor
+- 🌀 **Auto fan control**: a 12V 80mm fan adjusts airflow based on air quality
+- 🌡️ **Temperature & humidity** readings from a DHT22 sensor
+- 🧽 **HEPA filter** (reusable / replaceable) for clean air
+- 📟 **Live display** on the top cover showing real-time sensor data
+- ⚡ **Energy-efficient**, compact design (Ø100 mm × 200 mm)
+
+**Hardware:** `ESP32-S3` · `PMS5003` · `DHT22` · `12V Fan` · `HEPA Filter`
 
 ### 🧠 Skills
 
