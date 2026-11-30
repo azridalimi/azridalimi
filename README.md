@@ -18,6 +18,8 @@
   <img src="assets/mnrb-logo.png" alt="MNRB Holdings Berhad" title="MNRB Holdings Berhad — Scholarship" height="45" />
   &nbsp;&nbsp;&nbsp;
   <img src="assets/myso-logo.jpg" alt="Malaysia Young Scientists Organisation (MYSO)" title="Malaysia Young Scientists Organisation (MYSO)" height="55" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="assets/aws-academy-logo.png" alt="AWS Academy" title="AWS Academy" height="35" />
 </p>
 
 ---
