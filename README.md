@@ -136,6 +136,10 @@ We'll compare **PM2.5 levels, energy use, temperature, humidity, plant height an
 ### ⚡ Activity Log
 
 <!--START_SECTION:activity-->
+1. 🎉 Merged PR [#2](https://github.com/azridalimi/SCSE-1013/pull/2) in [azridalimi/SCSE-1013](https://github.com/azridalimi/SCSE-1013)
+2. 💪 Opened PR [#2](https://github.com/azridalimi/SCSE-1013/pull/2) in [azridalimi/SCSE-1013](https://github.com/azridalimi/SCSE-1013)
+3. 🎉 Merged PR [#1](https://github.com/azridalimi/SCSE-1013/pull/1) in [azridalimi/SCSE-1013](https://github.com/azridalimi/SCSE-1013)
+4. 💪 Opened PR [#1](https://github.com/azridalimi/SCSE-1013/pull/1) in [azridalimi/SCSE-1013](https://github.com/azridalimi/SCSE-1013)
 <!--END_SECTION:activity-->
 
 <sub>🔄 This log updates automatically every 6 hours from my public GitHub activity.</sub>
