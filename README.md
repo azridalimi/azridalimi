@@ -46,6 +46,7 @@
 |---|---|---|
 | 🌫️ **HazeShield Indoor Farm** | Smart air filtration & environmental monitoring system that protects indoor crops from transboundary haze (PM2.5). Team Verdanex entry for the **Global Sustainability Challenge 2026 (GSC26)** | [Website](https://azridalimi.github.io/hazeshield-website/) |
 | 🖨️ **Campus Print Shop Bill Calculator** | C++ group assignment for SCSE1013 Fundamental Programming Concepts, built with team **Kumpulun Enterprise**. I wrote the IPO (Input–Process–Output) table; teammates handled the pseudocode and flowchart | [Google Drive](https://drive.google.com/drive/folders/1y_1XJ5LJDWUpNqsBBFU08D_w8spSWEp-) |
+| 🗂️ **Perak Smart Attendance System (PSAS)** | Web-based attendance system for the Perak Inter-School Innovation Competition that replaces paper sign-in sheets. Has sign up / login, data import, participant search and printable reports (March attendance, male & female counts). Built with **PHP + MySQL (XAMPP)** using an iterative SDLC. Solo project for Database 2 (CD125), Kolej Matrikulasi Perak | — |
 
 <p align="center">
   <img src="assets/verdanex-logo.png" alt="VERDANEX logo" width="180" />
@@ -105,6 +106,9 @@ We'll compare **PM2.5 levels, energy use, temperature, humidity, plant height an
 
 <p>
   <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=flat-square&logo=xampp&logoColor=white" alt="XAMPP" />
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
