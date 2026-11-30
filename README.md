@@ -46,6 +46,12 @@
 |---|---|---|
 | 🌫️ **HazeShield** | Compact IoT air purifier prototype with real-time PM2.5, temperature & humidity monitoring and automatic fan control | [Website](https://azridalimi.github.io/hazeshield-website/) |
 
+<p align="center">
+  <img src="assets/verdanex-logo.png" alt="VERDANEX logo" width="180" />
+  <br />
+  <sub><b>VERDANEX</b> · <i>Innovating Today, Greening Tomorrow.</i></sub>
+</p>
+
 #### 🌫️ HazeShield — *Breathe Cleaner, Live Greener*
 
 <p align="center">
