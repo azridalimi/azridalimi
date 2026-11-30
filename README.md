@@ -34,7 +34,7 @@
 - 🏅 **MNRB Scholarship Fund** recipient (MNRB Holdings Berhad)
 - 🌾 Co-creator of **AEROVISION SMART FARMING**, an IoT smart-farming innovation
 - 📊 Aspiring **Data Engineer**, interested in data pipelines, visualization and cloud computing
-- 🤝 Committee Member at **Inotech Studio Community**, member of **PERSAKA** and **FAVORIOT**
+- 🤝 Committee Member at **[Inotech Studio](https://inotechstudio.com/) Community**, member of **PERSAKA** and **FAVORIOT**
 
 ### 🎓 Education
 
@@ -47,7 +47,7 @@
 
 ### 💼 Experience & Involvement
 
-- **Committee Member**, Inotech Studio Community *(Nov 2026 – Present, Remote)*
+- **Committee Member**, [Inotech Studio](https://inotechstudio.com/) Community *(Nov 2026 – Present, Remote)*: Malaysian maker community and studio for 3D printing, microcontrollers, sensors and hands-on maker projects
 - **Member**, FAVORIOT *(Nov 2026 – Present)*
 - **Student Member**, Persatuan Mahasiswa Sains Komputer (PERSAKA), UTM *(Nov 2026 – Present)*
 - **Scholar**, MNRB Group *(Jun 2025 – Present)*
