@@ -1,0 +1,76 @@
+name: NEXUS Developer Telemetry
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+
+  workflow_dispatch:
+
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/generate_telemetry.py"
+      - ".github/workflows/telemetry.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nexus-telemetry
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    name: Generate Developer Analytics
+
+    runs-on: ubuntu-latest
+
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate NEXUS dashboards
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/generate_telemetry.py
+
+      - name: Validate generated SVG files
+        run: |
+          python - <<'PY'
+          import xml.etree.ElementTree as ET
+
+          files = [
+              "assets/telemetry.svg",
+              "assets/languages.svg",
+              "assets/streak.svg",
+          ]
+
+          for file in files:
+              ET.parse(file)
+              print(f"Valid SVG: {file}")
+          PY
+
+      - name: Publish generated dashboards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add assets/telemetry.svg
+          git add assets/languages.svg
+          git add assets/streak.svg
+
+          if git diff --cached --quiet; then
+            echo "No telemetry changes."
+          else
+            git commit -m "chore: refresh NEXUS developer telemetry"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
