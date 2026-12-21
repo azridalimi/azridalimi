@@ -15,12 +15,13 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
-      - uses: Platane/snk@v3
+      name: Generate contribution snake
+      uses: Platane/snk/svg-only@v3
         with:
           github_user_name: azridalimi
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=#7C3AED&color_dots=#E2E8F0,#A5F3FC,#67E8F9,#38BDF8,#6366F1
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#22D3EE&color_dots=#161B2C,#312E81,#4F46E5,#818CF8,#C4B5FD
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
