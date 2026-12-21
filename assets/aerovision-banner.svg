@@ -1,0 +1,500 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="320"
+     viewBox="0 0 1200 320"
+     role="img"
+     aria-labelledby="title desc">
+
+  <title id="title">AeroVision — AV-INOFARMING</title>
+
+  <desc id="desc">
+    AI-integrated vertical aeroponic farming system
+    with sustainable CO2 enrichment.
+  </desc>
+
+  <defs>
+
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#070D18"/>
+      <stop offset=".5" stop-color="#081A1D"/>
+      <stop offset="1" stop-color="#082020"/>
+    </linearGradient>
+
+    <linearGradient id="titleGradient">
+      <stop stop-color="#F1F5F9"/>
+      <stop offset=".5" stop-color="#99F6E4"/>
+      <stop offset="1" stop-color="#2DD4BF"/>
+    </linearGradient>
+
+    <linearGradient id="accent">
+      <stop stop-color="#2DD4BF"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+
+    <radialGradient id="glow">
+      <stop stop-color="#2DD4BF" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#2DD4BF"
+            stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="towerGlow">
+      <stop stop-color="#10B981" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#10B981"
+            stop-opacity="0"/>
+    </radialGradient>
+
+    <pattern id="grid"
+             width="28" height="28"
+             patternUnits="userSpaceOnUse">
+
+      <path d="M28 0H0V28"
+            fill="none"
+            stroke="#94A3B8"
+            stroke-width=".6"
+            opacity=".13"/>
+
+    </pattern>
+
+    <clipPath id="clip">
+      <rect width="1200" height="320" rx="24"/>
+    </clipPath>
+
+    <!-- Plant symbol -->
+
+    <symbol id="leaf" viewBox="0 0 24 24">
+      <path d="M12 4
+               Q20 9 18 18
+               Q10 20 8 12
+               Q8 7 12 4Z"
+            fill="#34D399"/>
+      <path d="M11 8 Q14 12 12 18"
+            fill="none"
+            stroke="#A7F3D0"
+            stroke-width="1"
+            stroke-linecap="round"/>
+    </symbol>
+
+  </defs>
+
+  <g clip-path="url(#clip)">
+
+    <!-- Background -->
+
+    <rect width="1200" height="320"
+          fill="url(#bg)"/>
+
+    <circle cx="920" cy="160" r="300"
+            fill="url(#glow)"/>
+
+    <rect width="1200" height="320"
+          fill="url(#grid)"/>
+
+    <!-- Environmental data particles -->
+
+    <g fill="#5EEAD4">
+
+      <circle cx="760" cy="75" r="2">
+        <animate attributeName="cy"
+                 values="75;45;75"
+                 dur="7s"
+                 repeatCount="indefinite"/>
+        <animate attributeName="opacity"
+                 values=".1;.8;.1"
+                 dur="5s"
+                 repeatCount="indefinite"/>
+      </circle>
+
+      <circle cx="1130" cy="90" r="2">
+        <animate attributeName="opacity"
+                 values=".2;1;.2"
+                 dur="4s"
+                 repeatCount="indefinite"/>
+      </circle>
+
+      <circle cx="790" cy="235" r="2.5">
+        <animate attributeName="cy"
+                 values="235;205;235"
+                 dur="9s"
+                 repeatCount="indefinite"/>
+      </circle>
+
+      <circle cx="1160" cy="245" r="2"/>
+
+      <circle cx="700" cy="165" r="1.5"/>
+
+      <circle cx="1080" cy="55" r="1.5"/>
+
+    </g>
+
+    <!-- Orbital data connections -->
+
+    <g transform="translate(947 160)">
+
+      <circle r="145" fill="url(#towerGlow)"/>
+
+      <!-- Connection lines -->
+
+      <g stroke="#2DD4BF"
+         stroke-opacity=".18"
+         stroke-width="1">
+
+        <path d="M-130 -55 L-58 -35"/>
+        <path d="M130 -55 L58 -35"/>
+        <path d="M-125 70 L-55 45"/>
+        <path d="M125 70 L55 45"/>
+        <path d="M0 -145 V-88"/>
+        <path d="M0 145 V93"/>
+
+      </g>
+
+      <!-- Orbital rings -->
+
+      <g fill="none">
+
+        <circle r="130"
+                stroke="#2DD4BF"
+                stroke-width="1"
+                stroke-dasharray="2 8"
+                opacity=".4"/>
+
+        <ellipse rx="145" ry="45"
+                 stroke="#22D3EE"
+                 stroke-width="1"
+                 transform="rotate(-25)"
+                 opacity=".3"/>
+
+        <ellipse rx="145" ry="45"
+                 stroke="#34D399"
+                 stroke-width="1"
+                 transform="rotate(25)"
+                 opacity=".3"/>
+
+        <g>
+
+          <animateTransform
+            attributeName="transform"
+            type="rotate"
+            from="0"
+            to="360"
+            dur="35s"
+            repeatCount="indefinite"/>
+
+          <circle r="105"
+                  stroke="#5EEAD4"
+                  stroke-width="1.5"
+                  stroke-dasharray="75 25 10 20"
+                  opacity=".55"/>
+
+        </g>
+
+      </g>
+
+      <!-- Tower -->
+
+      <g>
+
+        <!-- Glow -->
+
+        <rect x="-38" y="-78"
+              width="76" height="160" rx="12"
+              fill="#2DD4BF" opacity=".06"/>
+
+        <!-- Main structure -->
+
+        <rect x="-34" y="-75"
+              width="68" height="154" rx="10"
+              fill="#07191C"
+              stroke="url(#accent)"
+              stroke-width="2"/>
+
+        <!-- Top module -->
+
+        <path d="M-20 -94 H20 L15 -75 H-15 Z"
+              fill="#0B2A26"
+              stroke="#2DD4BF"
+              stroke-width="2"/>
+
+        <circle cy="-85" r="4" fill="#2DD4BF">
+          <animate attributeName="opacity"
+                   values=".3;1;.3"
+                   dur="3s"
+                   repeatCount="indefinite"/>
+        </circle>
+
+        <!-- Farming levels -->
+
+        <g fill="#0B2A26"
+           stroke="#34D399"
+           stroke-width="1.5">
+
+          <rect x="-34" y="-58"
+                width="68" height="34" rx="7"/>
+
+          <rect x="-34" y="-18"
+                width="68" height="34" rx="7"/>
+
+          <rect x="-34" y="22"
+                width="68" height="34" rx="7"/>
+
+        </g>
+
+        <!-- Plants -->
+
+        <use href="#leaf" x="-18" y="-52" width="16" height="16"/>
+        <use href="#leaf" x="4" y="-52" width="16" height="16"/>
+        <use href="#leaf" x="-18" y="-12" width="16" height="16"/>
+        <use href="#leaf" x="4" y="-12" width="16" height="16"/>
+        <use href="#leaf" x="-18" y="28" width="16" height="16"/>
+        <use href="#leaf" x="4" y="28" width="16" height="16"/>
+
+        <!-- Nutrient droplets -->
+
+        <g fill="#22D3EE">
+
+          <circle cx="-12" cy="-30" r="2.5">
+            <animate attributeName="cy"
+                     values="-58;-30"
+                     dur="3.5s"
+                     repeatCount="indefinite"/>
+            <animate attributeName="opacity"
+                     values="0;1;0"
+                     dur="3.5s"
+                     repeatCount="indefinite"/>
+          </circle>
+
+          <circle cx="14" cy="-5" r="2.5">
+            <animate attributeName="cy"
+                     values="-18;10"
+                     dur="3s"
+                     begin="1s"
+                     repeatCount="indefinite"/>
+            <animate attributeName="opacity"
+                     values="0;1;0"
+                     dur="3s"
+                     begin="1s"
+                     repeatCount="indefinite"/>
+          </circle>
+
+          <circle cx="-3" cy="35" r="2.5">
+            <animate attributeName="cy"
+                     values="22;48"
+                     dur="2.8s"
+                     begin="2s"
+                     repeatCount="indefinite"/>
+            <animate attributeName="opacity"
+                     values="0;1;0"
+                     dur="2.8s"
+                     begin="2s"
+                     repeatCount="indefinite"/>
+          </circle>
+
+        </g>
+
+        <!-- Base -->
+
+        <rect x="-45" y="79"
+              width="90" height="14" rx="7"
+              fill="#0B2A26"
+              stroke="#2DD4BF"
+              stroke-width="2"/>
+
+      </g>
+
+      <!-- Sensor nodes -->
+
+      <g>
+
+        <!-- CO2 -->
+
+        <g transform="translate(-130 -55)">
+          <circle r="17"
+                  fill="#0B2A26"
+                  stroke="#2DD4BF"
+                  stroke-width="1.5"/>
+          <text y="4"
+                text-anchor="middle"
+                font-family="monospace"
+                font-size="10"
+                fill="#A7F3D0">
+            CO₂
+          </text>
+        </g>
+
+        <!-- TEMP -->
+
+        <g transform="translate(130 -55)">
+          <circle r="17"
+                  fill="#0B2A26"
+                  stroke="#22D3EE"
+                  stroke-width="1.5"/>
+          <text y="4"
+                text-anchor="middle"
+                font-family="monospace"
+                font-size="10"
+                fill="#A5F3FC">
+            °C
+          </text>
+        </g>
+
+        <!-- HUMIDITY -->
+
+        <g transform="translate(-125 70)">
+          <circle r="17"
+                  fill="#0B2A26"
+                  stroke="#60A5FA"
+                  stroke-width="1.5"/>
+          <text y="4"
+                text-anchor="middle"
+                font-family="monospace"
+                font-size="10"
+                fill="#BFDBFE">
+            H₂O
+          </text>
+        </g>
+
+        <!-- LIGHT -->
+
+        <g transform="translate(125 70)">
+          <circle r="17"
+                  fill="#0B2A26"
+                  stroke="#A78BFA"
+                  stroke-width="1.5"/>
+          <text y="4"
+                text-anchor="middle"
+                font-family="monospace"
+                font-size="10"
+                fill="#DDD6FE">
+            UV
+          </text>
+        </g>
+
+        <!-- AI -->
+
+        <g transform="translate(0 -145)">
+          <circle r="16"
+                  fill="#0B2A26"
+                  stroke="#A78BFA"
+                  stroke-width="1.5"/>
+          <text y="4"
+                text-anchor="middle"
+                font-family="monospace"
+                font-size="11"
+                fill="#DDD6FE">
+            AI
+          </text>
+          <animateTransform
+            attributeName="transform"
+            type="translate"
+            values="0 -145;0 -151;0 -145"
+            dur="5s"
+            repeatCount="indefinite"/>
+        </g>
+
+        <!-- IoT -->
+
+        <g transform="translate(0 145)">
+          <circle r="16"
+                  fill="#0B2A26"
+                  stroke="#60A5FA"
+                  stroke-width="1.5"/>
+          <text y="4"
+                text-anchor="middle"
+                font-family="monospace"
+                font-size="11"
+                fill="#BFDBFE">
+            IoT
+          </text>
+        </g>
+
+      </g>
+
+    </g>
+
+    <!-- Featured indicator -->
+
+    <rect x="48" y="35"
+          width="245" height="35" rx="9"
+          fill="#2DD4BF" fill-opacity=".07"
+          stroke="#2DD4BF" stroke-opacity=".3"/>
+
+    <circle cx="68" cy="52" r="4"
+            fill="#34D399">
+      <animate attributeName="opacity"
+               values=".35;1;.35"
+               dur="3s"
+               repeatCount="indefinite"/>
+    </circle>
+
+    <text x="84" y="58"
+          font-family="monospace"
+          font-size="15"
+          letter-spacing="2"
+          fill="#5EEAD4">
+      FEATURED PROJECT
+    </text>
+
+    <!-- Title -->
+
+    <text x="45" y="152"
+          font-family="Arial, Helvetica, sans-serif"
+          font-weight="700"
+          font-size="72"
+          letter-spacing="-2"
+          fill="url(#titleGradient)">
+      AEROVISION.
+    </text>
+
+    <text x="50" y="196"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="26"
+          fill="#CBD5E1">
+      Intelligent Vertical Agriculture
+    </text>
+
+    <!-- Divider -->
+
+    <path d="M50 225 H660"
+          stroke="#334155"/>
+
+    <path d="M50 225 H190"
+          stroke="url(#accent)"
+          stroke-width="2"/>
+
+    <!-- Metadata -->
+
+    <text x="50" y="268"
+          font-family="monospace"
+          font-size="17"
+          letter-spacing="2"
+          fill="#94A3B8">
+      INOTECH / PPIPK 2025 / AI + IOT
+    </text>
+
+    <!-- Project identifier -->
+
+    <text x="1155" y="40"
+          text-anchor="end"
+          font-family="monospace"
+          font-size="13"
+          letter-spacing="2"
+          fill="#94A3B8">
+      PRJ — 002
+    </text>
+
+    <text x="1155" y="295"
+          text-anchor="end"
+          font-family="monospace"
+          font-size="12"
+          letter-spacing="2"
+          fill="#64748B">
+      SMART AGRICULTURE
+    </text>
+
+  </g>
+
+  <rect x="1" y="1"
+        width="1198" height="318" rx="24"
+        fill="none"
+        stroke="#2DD4BF"
+        stroke-opacity=".25"/>
+
+</svg>
