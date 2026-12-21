@@ -751,17 +751,194 @@ I am a recipient of the **MNRB Scholarship Fund**, supporting my academic journe
 
 <br />
 
-## `05` &nbsp; Community & Affiliations
+<!-- ═══════════ 05 COMMUNITY & AFFILIATIONS ═══════════ -->
 
 <p align="center">
-  <img src="./assets/mnrb-logo.png" height="40" alt="MNRB Holdings Berhad" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="./assets/inotech-logo.png" height="40" alt="Inotech Studio" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="./assets/favoriot-logo.png" height="30" alt="FAVORIOT" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="./assets/persaka-logo.png" height="35" alt="PERSAKA" />
+  <img
+    src="./assets/section-community.svg"
+    width="100%"
+    alt="05 — Community and Affiliations"
+  />
 </p>
+
+Beyond academics, I enjoy being part of communities that bring together **technology, innovation, leadership and collaborative learning**.
+
+<!-- ────────── CONSTELLATION NETWORK ────────── -->
+
+<p align="center">
+  <img
+    src="./assets/community-network.svg"
+    width="100%"
+    alt="Community Network — Inotech Studio, FAVORIOT, PERSAKA and MNRB"
+  />
+</p>
+
+<!-- ────────── ORGANISATION CARDS ────────── -->
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+
+<br />
+
+<a href="https://inotechstudio.com/">
+  <img
+    src="./assets/inotech-logo.png"
+    height="65"
+    alt="Inotech Studio"
+  />
+</a>
+
+<h3>Inotech Studio</h3>
+
+<sub>MAKER COMMUNITY</sub>
+
+<br /><br />
+
+<strong>Committee Member</strong>
+
+<p>
+A Malaysian maker community focused on 3D printing, microcontrollers, sensors and hands-on innovation.
+</p>
+
+<sub>NOV 2026 · REMOTE</sub>
+
+<br /><br />
+
+<a href="https://inotechstudio.com/">
+  <strong>Explore Inotech ↗</strong>
+</a>
+
+<br /><br />
+
+</td>
+
+<td width="50%" align="center" valign="top">
+
+<br />
+
+<img
+  src="./assets/favoriot-logo.png"
+  height="65"
+  alt="FAVORIOT"
+/>
+
+<h3>FAVORIOT</h3>
+
+<sub>INTERNET OF THINGS</sub>
+
+<br /><br />
+
+<strong>Member</strong>
+
+<p>
+Exploring the Internet of Things ecosystem, connected devices and the relationship between hardware and data.
+</p>
+
+<sub>NOV 2026 · MALAYSIA</sub>
+
+<br /><br />
+
+</td>
+  </tr>
+
+  <tr>
+    <td width="50%" align="center" valign="top">
+
+<br />
+
+<img
+  src="./assets/persaka-logo.png"
+  height="65"
+  alt="PERSAKA UTM"
+/>
+
+<h3>PERSAKA</h3>
+
+<sub>COMPUTER SCIENCE COMMUNITY</sub>
+
+<br /><br />
+
+<strong>Student Member</strong>
+
+<p>
+Persatuan Mahasiswa Sains Komputer, Universiti Teknologi Malaysia. A community connecting computer science students through academic and professional development.
+</p>
+
+<sub>NOV 2026 · UTM</sub>
+
+<br /><br />
+
+</td>
+
+<td width="50%" align="center" valign="top">
+
+<br />
+
+<img
+  src="./assets/mnrb-logo.png"
+  height="65"
+  alt="MNRB Holdings Berhad"
+/>
+
+<h3>MNRB Group</h3>
+
+<sub>ACADEMIC RECOGNITION</sub>
+
+<br /><br />
+
+<strong>Scholarship Recipient</strong>
+
+<p>
+Recipient of the MNRB Scholarship Fund, supporting my academic journey in Computer Science and Data Engineering.
+</p>
+
+<sub>JUN 2025 · MALAYSIA</sub>
+
+<br /><br />
+
+</td>
+  </tr>
+</table>
+
+<!-- ────────── ADDITIONAL PROGRAMMES ────────── -->
+
+<p align="center">
+  <img
+    src="./assets/community-programmes.svg"
+    width="100%"
+    alt="Additional Organisations and Programmes"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="./assets/myso-logo.jpg"
+    height="65"
+    alt="Malaysia Young Scientists Organisation"
+  />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img
+    src="./assets/aws-academy-logo.png"
+    height="55"
+    alt="AWS Academy"
+  />
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <img
+    src="./assets/wysii-logo.png"
+    height="65"
+    alt="World Youth STEM Invention Innovation"
+  />
+</p>
+
+<p align="center">
+  <sub>
+    MYSO &nbsp; / &nbsp; AWS ACADEMY &nbsp; / &nbsp; WYSII
+  </sub>
+</p>
+
+<details>
+<summary><strong>Community &amp; Involvement Overview</strong></summary>
 
 <br />
 
@@ -772,30 +949,17 @@ I am a recipient of the **MNRB Scholarship Fund**, supporting my academic journe
 | PERSAKA UTM | Student Member | Nov 2026 |
 | MNRB Group | Scholarship Recipient | Jun 2025 |
 
-<details>
-<summary><strong>Additional organisations & programmes</strong></summary>
+#### Areas of Interest
 
-<br />
-
-<p align="center">
-  <img src="./assets/myso-logo.jpg" height="50" alt="MYSO" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="./assets/aws-academy-logo.png" height="35" alt="AWS Academy" />
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="./assets/wysii-logo.png" height="45" alt="WYSII" />
-</p>
-
-<p align="center">
-  <sub>
-    Malaysia Young Scientists Organisation · AWS Academy · WYSII
-  </sub>
-</p>
+- Maker culture and technical innovation
+- STEM outreach and collaborative learning
+- Internet of Things
+- Leadership and community development
+- Industry engagement
 
 </details>
 
 <br />
-
-## `06` &nbsp; GitHub Telemetry
 
 <p align="center">
   <img
