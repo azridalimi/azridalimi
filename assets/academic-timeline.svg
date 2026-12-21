@@ -1,0 +1,480 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="850"
+     viewBox="0 0 1200 850"
+     role="img"
+     aria-labelledby="title desc">
+
+  <title id="title">Muhammad Azri — Academic Journey</title>
+
+  <desc id="desc">
+    Universiti Teknologi Malaysia, Data Engineering.
+    Kolej Matrikulasi Perak, CGPA 4.00 and PAL Leader.
+    MNRB Scholarship Fund recipient.
+  </desc>
+
+  <defs>
+
+    <!-- Background gradients -->
+
+    <linearGradient id="cyanBg" x2="1" y2="1">
+      <stop stop-color="#102435"/>
+      <stop offset="1" stop-color="#0B1120"/>
+    </linearGradient>
+
+    <linearGradient id="purpleBg" x2="1" y2="1">
+      <stop stop-color="#1B1934"/>
+      <stop offset="1" stop-color="#0B1120"/>
+    </linearGradient>
+
+    <linearGradient id="goldBg" x2="1" y2="1">
+      <stop stop-color="#282117"/>
+      <stop offset="1" stop-color="#10131E"/>
+    </linearGradient>
+
+    <linearGradient id="gold">
+      <stop stop-color="#FDE68A"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+
+    <linearGradient id="timeline" x1="0" y1="0"
+                    x2="0" y2="1">
+      <stop stop-color="#22D3EE"/>
+      <stop offset=".5" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#FBBF24"/>
+    </linearGradient>
+
+    <linearGradient id="energy" x1="0" y1="0"
+                    x2="0" y2="1">
+      <stop stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FFFFFF"
+            stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Engineering grid -->
+
+    <pattern id="grid" width="28" height="28"
+             patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28"
+            fill="none"
+            stroke="#94A3B8"
+            stroke-width=".6"
+            opacity=".12"/>
+    </pattern>
+
+    <clipPath id="lineClip">
+      <rect x="33" y="31" width="5" height="620"/>
+    </clipPath>
+
+  </defs>
+
+  <!-- ================================== -->
+  <!-- VERTICAL TIMELINE                  -->
+  <!-- ================================== -->
+
+  <rect x="34" y="31" width="3" height="620"
+        rx="1.5" fill="url(#timeline)"
+        opacity=".5"/>
+
+  <g clip-path="url(#lineClip)">
+
+    <rect x="33" y="0" width="5" height="120"
+          fill="url(#energy)">
+      <animate attributeName="y"
+               values="-100;660"
+               dur="6s"
+               repeatCount="indefinite"/>
+    </rect>
+
+  </g>
+
+  <!-- ================================== -->
+  <!-- MILESTONE 01 / UTM                -->
+  <!-- ================================== -->
+
+  <g transform="translate(35 32)">
+
+    <circle r="17" fill="#22D3EE" opacity=".12">
+      <animate attributeName="r"
+               values="14;21;14"
+               dur="4s"
+               repeatCount="indefinite"/>
+    </circle>
+
+    <circle r="10" fill="#0B1120"
+            stroke="#22D3EE" stroke-width="2"/>
+
+    <circle r="4" fill="#67E8F9"/>
+
+  </g>
+
+  <text x="78" y="40"
+        font-family="monospace"
+        font-size="20" letter-spacing="3"
+        fill="#67E8F9">OCT 2026</text>
+
+  <path d="M235 32 H1180"
+        stroke="#334155"
+        stroke-dasharray="3 8"/>
+
+  <!-- University card -->
+
+  <g transform="translate(78 65)">
+
+    <rect width="1102" height="198" rx="22"
+          fill="url(#cyanBg)"
+          stroke="#22D3EE"
+          stroke-opacity=".35"/>
+
+    <rect width="1102" height="198" rx="22"
+          fill="url(#grid)"/>
+
+    <!-- University icon -->
+
+    <rect x="28" y="28" width="64" height="64"
+          rx="16" fill="#22D3EE"
+          fill-opacity=".09"
+          stroke="#22D3EE"
+          stroke-opacity=".3"/>
+
+    <g transform="translate(60 60)"
+       fill="none" stroke="#67E8F9"
+       stroke-width="2"
+       stroke-linejoin="round"
+       stroke-linecap="round">
+
+      <path d="M-23 -7 L0 -21 L23 -7Z"/>
+      <path d="M-20 18 H20"/>
+      <path d="M-24 23 H24"/>
+      <path d="M-15 -3 V14 M-5 -3 V14
+               M5 -3 V14 M15 -3 V14"/>
+
+    </g>
+
+    <!-- University identity -->
+
+    <text x="115" y="48"
+          font-family="monospace"
+          font-size="17" letter-spacing="3"
+          fill="#67E8F9">HIGHER EDUCATION</text>
+
+    <text x="113" y="91"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="35" font-weight="700"
+          fill="#F1F5F9">Universiti Teknologi Malaysia</text>
+
+    <path d="M30 112 H1070"
+          stroke="#334155"/>
+
+    <text x="30" y="147"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="24"
+          fill="#E2E8F0">Bachelor of Computer Science</text>
+
+    <text x="30" y="178"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="21"
+          fill="#94A3B8">Data Engineering with Honours</text>
+
+    <!-- Decorative identity -->
+
+    <text x="1065" y="58"
+          text-anchor="end"
+          font-family="monospace"
+          font-size="18" letter-spacing="2"
+          fill="#67E8F9">UTM / 01</text>
+
+    <g transform="translate(1015 155)"
+       fill="none" stroke="#22D3EE">
+
+      <circle r="26" stroke-opacity=".25"/>
+
+      <circle r="33" stroke-dasharray="3 6"
+              stroke-opacity=".5">
+        <animateTransform
+          attributeName="transform"
+          type="rotate"
+          from="0" to="360"
+          dur="22s"
+          repeatCount="indefinite"/>
+      </circle>
+
+      <path d="M-12 0 H12 M0 -12 V12"
+            stroke-opacity=".7"/>
+
+      <circle r="4" fill="#22D3EE"/>
+
+    </g>
+
+  </g>
+
+  <!-- ================================== -->
+  <!-- MILESTONE 02 / MATRICULATION      -->
+  <!-- ================================== -->
+
+  <g transform="translate(35 310)">
+
+    <circle r="17" fill="#A78BFA" opacity=".12">
+      <animate attributeName="r"
+               values="14;21;14"
+               dur="4s"
+               begin="1s"
+               repeatCount="indefinite"/>
+    </circle>
+
+    <circle r="10" fill="#0B1120"
+            stroke="#A78BFA" stroke-width="2"/>
+
+    <circle r="4" fill="#C4B5FD"/>
+
+  </g>
+
+  <text x="78" y="318"
+        font-family="monospace"
+        font-size="20" letter-spacing="3"
+        fill="#C4B5FD">JUN 2025 — APR 2026</text>
+
+  <path d="M405 310 H1180"
+        stroke="#334155"
+        stroke-dasharray="3 8"/>
+
+  <!-- Matriculation card -->
+
+  <g transform="translate(78 343)">
+
+    <rect width="1102" height="260" rx="22"
+          fill="url(#purpleBg)"
+          stroke="#A78BFA"
+          stroke-opacity=".35"/>
+
+    <rect width="1102" height="260" rx="22"
+          fill="url(#grid)"/>
+
+    <!-- Graduation cap -->
+
+    <rect x="28" y="28" width="64" height="64"
+          rx="16" fill="#A78BFA"
+          fill-opacity=".09"
+          stroke="#A78BFA"
+          stroke-opacity=".3"/>
+
+    <g transform="translate(60 60)"
+       fill="none" stroke="#C4B5FD"
+       stroke-width="2"
+       stroke-linejoin="round"
+       stroke-linecap="round">
+
+      <path d="M-25 -5 L0 -18 L25 -5 L0 8Z"/>
+      <path d="M-16 0 V10 Q0 21 16 10 V0"/>
+      <path d="M25 -5 V12"/>
+
+    </g>
+
+    <text x="115" y="48"
+          font-family="monospace"
+          font-size="17" letter-spacing="3"
+          fill="#C4B5FD">PRE-UNIVERSITY</text>
+
+    <text x="113" y="91"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="35" font-weight="700"
+          fill="#F1F5F9">Kolej Matrikulasi Perak</text>
+
+    <text x="1065" y="58"
+          text-anchor="end"
+          font-family="monospace"
+          font-size="18" letter-spacing="2"
+          fill="#C4B5FD">KMPK / 02</text>
+
+    <text x="30" y="130"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="23"
+          fill="#CBD5E1">Matriculation Programme · Computer Science</text>
+
+    <!-- Achievement 01 / CGPA -->
+
+    <rect x="28" y="152"
+          width="510" height="86" rx="15"
+          fill="#FBBF24" fill-opacity=".055"
+          stroke="#FBBF24" stroke-opacity=".3"/>
+
+    <text x="50" y="194"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="35" font-weight="700"
+          fill="url(#gold)">4.00 / 4.00</text>
+
+    <text x="51" y="221"
+          font-family="monospace"
+          font-size="15" letter-spacing="2"
+          fill="#FDE68A">CUMULATIVE GPA</text>
+
+    <!-- Gold star -->
+
+    <g transform="translate(480 195)">
+
+      <path d="M0 -25 L7 -8 L25 0
+               L7 8 L0 25 L-7 8
+               L-25 0 L-7 -8Z"
+            fill="#FBBF24" fill-opacity=".1"
+            stroke="#FBBF24" stroke-width="2">
+
+        <animate attributeName="opacity"
+                 values=".55;1;.55"
+                 dur="4s"
+                 repeatCount="indefinite"/>
+
+      </path>
+
+      <circle r="4" fill="#FDE68A"/>
+
+    </g>
+
+    <!-- Achievement 02 / PAL -->
+
+    <rect x="562" y="152"
+          width="512" height="86" rx="15"
+          fill="#60A5FA" fill-opacity=".06"
+          stroke="#60A5FA" stroke-opacity=".3"/>
+
+    <text x="585" y="194"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="33" font-weight="700"
+          fill="#BFDBFE">PAL Leader</text>
+
+    <text x="586" y="221"
+          font-family="monospace"
+          font-size="15" letter-spacing="2"
+          fill="#93C5FD">SUPREMO MATHEMATIC</text>
+
+    <!-- Leadership icon -->
+
+    <g transform="translate(1015 195)"
+       stroke="#93C5FD"
+       stroke-width="2"
+       fill="none"
+       stroke-linecap="round">
+
+      <circle cy="-9" r="10"/>
+      <circle cx="-22" cy="-2" r="6"/>
+      <circle cx="22" cy="-2" r="6"/>
+      <path d="M-17 21 Q0 1 17 21"/>
+      <path d="M-30 16 Q-25 8 -18 10"/>
+      <path d="M30 16 Q25 8 18 10"/>
+
+    </g>
+
+  </g>
+
+  <!-- ================================== -->
+  <!-- MILESTONE 03 / SCHOLARSHIP        -->
+  <!-- ================================== -->
+
+  <g transform="translate(35 650)">
+
+    <circle r="17" fill="#FBBF24" opacity=".12">
+      <animate attributeName="r"
+               values="14;21;14"
+               dur="4s"
+               begin="2s"
+               repeatCount="indefinite"/>
+    </circle>
+
+    <circle r="10" fill="#0B1120"
+            stroke="#FBBF24" stroke-width="2"/>
+
+    <circle r="4" fill="#FDE68A"/>
+
+  </g>
+
+  <text x="78" y="658"
+        font-family="monospace"
+        font-size="20" letter-spacing="3"
+        fill="#FDE68A">JUN 2025</text>
+
+  <path d="M235 650 H1180"
+        stroke="#334155"
+        stroke-dasharray="3 8"/>
+
+  <!-- Scholarship card -->
+
+  <g transform="translate(78 683)">
+
+    <rect width="1102" height="155" rx="22"
+          fill="url(#goldBg)"
+          stroke="#FBBF24"
+          stroke-opacity=".45"/>
+
+    <rect width="1102" height="155" rx="22"
+          fill="url(#grid)"/>
+
+    <!-- Medal -->
+
+    <rect x="28" y="35"
+          width="84" height="84" rx="20"
+          fill="#FBBF24" fill-opacity=".08"
+          stroke="#FBBF24" stroke-opacity=".3"/>
+
+    <g transform="translate(70 74)"
+       fill="none"
+       stroke="#FBBF24" stroke-width="2"
+       stroke-linejoin="round">
+
+      <circle cy="-7" r="20"/>
+
+      <path d="M-14 8 L-19 29 L0 21
+               L19 29 L14 8"/>
+
+      <path d="M0 -20 L4 -11 L14 -10
+               L7 -3 L9 7 L0 2
+               L-9 7 L-7 -3
+               L-14 -10 L-4 -11Z"
+            fill="#FBBF24" fill-opacity=".25"/>
+
+    </g>
+
+    <!-- Scholarship details -->
+
+    <text x="135" y="43"
+          font-family="monospace"
+          font-size="17" letter-spacing="3"
+          fill="#FDE68A">SCHOLARSHIP RECOGNITION</text>
+
+    <text x="133" y="88"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="36" font-weight="700"
+          fill="url(#gold)">MNRB Scholarship Fund</text>
+
+    <text x="135" y="124"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="23"
+          fill="#CBD5E1">MNRB Holdings Berhad</text>
+
+    <!-- Decorative status -->
+
+    <text x="1065" y="48"
+          text-anchor="end"
+          font-family="monospace"
+          font-size="16" letter-spacing="2"
+          fill="#FBBF24">SCHOLAR / 03</text>
+
+    <!-- Animated star -->
+
+    <g transform="translate(1000 100)">
+
+      <path d="M0 -25 L6 -6 L25 0
+               L6 6 L0 25 L-6 6
+               L-25 0 L-6 -6Z"
+            fill="#FBBF24" opacity=".55">
+
+        <animate attributeName="opacity"
+                 values=".2;.8;.2"
+                 dur="5s"
+                 repeatCount="indefinite"/>
+
+      </path>
+
+    </g>
+
+  </g>
+
+</svg>
