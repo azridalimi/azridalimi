@@ -648,30 +648,106 @@ My long-term goal is to connect the physical and digital worlds through reliable
 </details>
 
 <br />
-## `04` &nbsp; Academic Journey
+<!-- ═══════════ 04 ACADEMIC JOURNEY ═══════════ -->
 
-### Universiti Teknologi Malaysia
+<p align="center">
+  <img
+    src="./assets/section-education.svg"
+    width="100%"
+    alt="04 — Education and Academic Journey"
+  />
+</p>
 
-`OCT 2026 — PRESENT`
+My academic journey combines **computer science, peer leadership and STEM innovation**, building the foundations for a career in data engineering.
 
-**Bachelor of Computer Science (Data Engineering) with Honours**
+<!-- ────────── ACADEMIC TIMELINE ────────── -->
 
-Focusing on the foundations of computer science, data management and engineering.
+<p align="center">
+  <img
+    src="./assets/academic-timeline.svg"
+    width="100%"
+    alt="Universiti Teknologi Malaysia — Data Engineering. Kolej Matrikulasi Perak — CGPA 4.00 and PAL Leader. MNRB Scholarship Fund recipient since June 2025."
+  />
+</p>
+
+<!-- ────────── ACADEMIC DETAILS ────────── -->
+
+<details>
+<summary><strong>01 &nbsp; / &nbsp; Universiti Teknologi Malaysia</strong></summary>
 
 <br />
 
-### Kolej Matrikulasi Perak
+**Bachelor of Computer Science (Data Engineering) with Honours**
 
-`JUN 2025 — APR 2026`
+`OCT 2026 — PRESENT`
+
+My undergraduate studies focus on building a strong foundation in computer science, database management and data engineering.
+
+#### Academic Interests
+
+- Data engineering and integration
+- Database management systems
+- Programming and computational thinking
+- Cloud computing
+- Data visualisation
+- Internet of Things
+
+</details>
+
+<details>
+<summary><strong>02 &nbsp; / &nbsp; Kolej Matrikulasi Perak</strong></summary>
+
+<br />
 
 **Matriculation Programme — Computer Science**
 
-| Academic Performance | Leadership |
-|:---|:---|
-| **4.00 / 4.00** | PAL Leader |
-| Cumulative GPA | Supremo Mathematic |
+`JUN 2025 — APR 2026`
 
-Facilitated peer-assisted learning sessions in Mathematics and STEM, helping students approach complex analytical problems.
+| Academic Record | Details |
+|:---|:---|
+| Institution | Kolej Matrikulasi Perak |
+| Programme | Computer Science |
+| CGPA | **4.00 / 4.00** |
+| Leadership | PAL Leader |
+| Programme Role | Supremo Mathematic |
+
+#### Peer-Assisted Learning
+
+As a **PAL Leader**, I facilitated peer-to-peer learning sessions in Mathematics and STEM subjects.
+
+I helped classmates break down complex analytical problems into manageable steps while developing my own communication, leadership and problem-solving skills.
+
+</details>
+
+<details>
+<summary><strong>03 &nbsp; / &nbsp; Scholarship & Recognition</strong></summary>
+
+<br />
+
+<p align="center">
+  <img
+    src="./assets/mnrb-logo.png"
+    height="65"
+    alt="MNRB Holdings Berhad"
+  />
+</p>
+
+<p align="center">
+  <strong>MNRB Scholarship Fund</strong>
+  <br />
+  <sub>MNRB HOLDINGS BERHAD</sub>
+</p>
+
+I am a recipient of the **MNRB Scholarship Fund**, supporting my academic journey in computer science and data engineering.
+
+| | |
+|:---|:---|
+| Recognition | MNRB Scholarship Fund |
+| Organisation | MNRB Holdings Berhad |
+| Recipient Since | June 2025 |
+| Field of Study | Computer Science |
+
+</details>
 
 <br />
 
