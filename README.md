@@ -1102,18 +1102,44 @@ The language chart represents code distribution, not proficiency.
 
 <br />
 
-## `07` &nbsp; Connect
-
-I'm interested in conversations around data engineering, IoT, sustainable technology and collaborative STEM innovation.
-
-<p align="center">
-  <a href="https://azridalimi.github.io/"><strong>Explore my portfolio ↗</strong></a>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/muhammad-azri-224b6241a/"><strong>Connect on LinkedIn ↗</strong></a>
-</p>
+<!-- ========================================================= -->
+<!-- 07 / CONNECT                                              -->
+<!-- ========================================================= -->
 
 <br />
 
 <p align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Designed around data. Driven by curiosity." />
+  <img src="./assets/section-connect.svg" width="100%" alt="07 — Connect" />
+</p>
+
+<p align="center">
+  <img src="./assets/connect-interface.svg" width="100%" alt="Let's build something. Data, technology and innovation." />
+</p>
+
+<p align="center">
+  I'm always open to meaningful conversations around
+  <strong>data engineering</strong>,
+  <strong>IoT</strong>,
+  <strong>sustainable technology</strong>
+  and collaborative STEM innovation.
+</p>
+
+<p align="center">
+  Whether it's exchanging ideas, exploring a project or building something together,
+  I'd love to connect.
+</p>
+
+<p align="center">
+  <a href="https://azridalimi.github.io/"><img src="./assets/connect-portfolio.svg" width="49%" alt="Explore my portfolio" /></a>
+  <a href="https://www.linkedin.com/in/muhammad-azri-224b6241a/"><img src="./assets/connect-linkedin.svg" width="49%" alt="Connect with Muhammad Azri on LinkedIn" /></a>
+</p>
+
+<!-- ========================================================= -->
+<!-- NEXUS / SIGNATURE                                         -->
+<!-- ========================================================= -->
+
+<br />
+
+<p align="center">
+  <img src="./assets/nexus-footer.svg" width="100%" alt="Muhammad Azri — From sensors to systems. From data to impact." />
 </p>
