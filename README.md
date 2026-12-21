@@ -398,42 +398,152 @@ AeroVision explores more resource-efficient approaches to agriculture through ve
 </details>
 
 <br />
-### 03 / Additional Projects
+<!-- ═══════════ SOFTWARE ARCHIVE ═══════════ -->
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<p align="center">
+  <img
+    src="./assets/software-archive.svg"
+    width="100%"
+    alt="Additional Projects — Software Archive"
+  />
+</p>
 
-#### Perak Smart Attendance System
+<!-- ────────── PROJECT CARDS ────────── -->
 
-<sub>DATABASE SYSTEMS / WEB DEVELOPMENT</sub>
+<p align="center">
+  <a href="#perak-smart-attendance"><img src="./assets/psas-card.svg" width="49%" alt="Perak Smart Attendance System — PHP, MySQL and XAMPP" /></a>
+  <a href="https://drive.google.com/drive/folders/1y_1XJ5LJDWUpNqsBBFU08D_w8spSWEp-"><img src="./assets/calculator-card.svg" width="49%" alt="Campus Print Shop Bill Calculator — C++ Group Project" /></a>
+</p>
 
-A digital attendance management system built for the Perak Inter-School Innovation Competition.
+<!-- ────────── PROJECT 003 / PSAS ────────── -->
 
-Features participant registration, data import, search and printable reports.
+<a name="perak-smart-attendance"></a>
 
-`PHP` `MySQL` `XAMPP`
+<details>
+<summary><strong>03 &nbsp; / &nbsp; Perak Smart Attendance System</strong></summary>
 
-<sub>Solo Project · CD125 · KMPk</sub>
+<br />
 
-</td>
-<td width="50%" valign="top">
+**A digital approach to attendance management.**
 
-#### Campus Print Shop Calculator
+Developed as a solo database project at **Kolej Matrikulasi Perak**, PSAS replaces paper-based attendance records with a centralised web application for the Perak Inter-School Innovation Competition.
 
-<sub>SOFTWARE FUNDAMENTALS / C++</sub>
+#### System Overview
 
-A collaborative programming assignment focused on billing calculations and structured problem-solving.
+```mermaid
+flowchart LR
 
-My contribution was the Input–Process–Output specification.
+    A["Web Interface"]
+    B{{"PHP Application"}}
+    C[("MySQL Database")]
+    D["Participant Search"]
+    E["Attendance Records"]
+    F["Printable Reports"]
 
-`C++` `IPO` `Problem Solving`
+    A --> B
+    B <--> C
+    B --> D
+    B --> E
+    B --> F
 
-[View documentation ↗](https://drive.google.com/drive/folders/1y_1XJ5LJDWUpNqsBBFU08D_w8spSWEp-)
+    classDef interface fill:#102A36,stroke:#22D3EE,stroke-width:2px,color:#E2E8F0
+    classDef core fill:#1E1B4B,stroke:#A78BFA,stroke-width:2px,color:#F1F5F9
+    classDef storage fill:#241942,stroke:#C4B5FD,stroke-width:2px,color:#E2E8F0
+    classDef output fill:#172554,stroke:#60A5FA,stroke-width:2px,color:#E2E8F0
 
-</td>
-</tr>
-</table>
+    class A interface
+    class B core
+    class C storage
+    class D,E,F output
+
+    linkStyle default stroke:#A78BFA,stroke-width:2px
+```
+
+#### Core Features
+
+- User registration and login
+- Participant data import
+- Participant search
+- Digital attendance management
+- Printable attendance reports
+- Attendance statistics and participant breakdowns
+
+#### Technical Stack
+
+| Component | Technology |
+|:---|:---|
+| Application | PHP |
+| Database | MySQL |
+| Development Environment | XAMPP |
+| Methodology | Iterative SDLC |
+
+#### Project Information
+
+| | |
+|:---|:---|
+| Project Type | Individual Assignment |
+| Institution | Kolej Matrikulasi Perak |
+| Course | Database 2 |
+| Course Code | CD125 |
+| Domain | Database Systems & Web Development |
+
+</details>
+
+<!-- ────────── PROJECT 004 / CALCULATOR ────────── -->
+
+<details>
+<summary><strong>04 &nbsp; / &nbsp; Campus Print Shop Bill Calculator</strong></summary>
+
+<br />
+
+**Translating everyday billing requirements into structured computational logic.**
+
+A collaborative programming assignment developed with **Kumpulun Enterprise** for the Fundamental Programming Concepts course at Universiti Teknologi Malaysia.
+
+#### Computational Model
+
+```mermaid
+flowchart LR
+
+    A["Input"]
+    B{{"Process"}}
+    C["Output"]
+
+    A --> B
+    B --> C
+
+    classDef input fill:#102A36,stroke:#22D3EE,stroke-width:2px,color:#E2E8F0
+    classDef process fill:#1E1B4B,stroke:#A78BFA,stroke-width:2px,color:#F1F5F9
+    classDef output fill:#102A28,stroke:#2DD4BF,stroke-width:2px,color:#E2E8F0
+
+    class A input
+    class B process
+    class C output
+
+    linkStyle default stroke:#60A5FA,stroke-width:2px
+```
+
+#### My Contribution
+
+I was responsible for developing the **Input–Process–Output (IPO) table**, identifying the required inputs, processing logic and expected outputs.
+
+My teammates contributed the pseudocode and flowchart.
+
+#### Project Information
+
+| | |
+|:---|:---|
+| Project Type | Group Assignment |
+| Team | Kumpulun Enterprise |
+| Institution | Universiti Teknologi Malaysia |
+| Course | Fundamental Programming Concepts |
+| Course Code | SCSE1013 |
+| Language | C++ |
+| Contribution | IPO Specification |
+
+**[View Project Documentation ↗](https://drive.google.com/drive/folders/1y_1XJ5LJDWUpNqsBBFU08D_w8spSWEp-)**
+
+</details>
 
 <br />
 
