@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="82"
+     viewBox="0 0 1200 82">
+
+  <defs>
+
+    <linearGradient id="accent">
+      <stop stop-color="#C4B5FD"/>
+      <stop offset=".5" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#60A5FA"/>
+    </linearGradient>
+
+    <linearGradient id="divider">
+      <stop stop-color="#A78BFA"/>
+      <stop offset=".5" stop-color="#6366F1"/>
+      <stop offset="1" stop-color="#22D3EE"
+            stop-opacity=".15"/>
+    </linearGradient>
+
+    <linearGradient id="scan">
+      <stop stop-color="#A78BFA" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#60A5FA"
+            stop-opacity="0"/>
+    </linearGradient>
+
+  </defs>
+
+  <!-- Section index -->
+
+  <rect x="2" y="7"
+        width="68" height="48" rx="11"
+        fill="#A78BFA" fill-opacity=".08"
+        stroke="#A78BFA" stroke-opacity=".35"/>
+
+  <text x="36" y="39"
+        text-anchor="middle"
+        font-family="monospace"
+        font-size="25"
+        font-weight="700"
+        fill="#A78BFA">05</text>
+
+  <path d="M100 10 L84 53"
+        stroke="#64748B"
+        stroke-width="2"/>
+
+  <!-- Title -->
+
+  <text x="122" y="43"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="37"
+        font-weight="700"
+        letter-spacing="4"
+        fill="url(#accent)">COMMUNITY</text>
+
+  <!-- Decorative slash -->
+
+  <g stroke="#64748B" opacity=".6">
+    <path d="M455 22 L447 40"/>
+    <path d="M464 22 L456 40"/>
+    <path d="M473 22 L465 40"/>
+  </g>
+
+  <!-- Connecting line -->
+
+  <path d="M495 31 H940"
+        stroke="#64748B"
+        stroke-opacity=".35"
+        stroke-dasharray="3 7"/>
+
+  <!-- Indicator -->
+
+  <circle cx="965" cy="31" r="4"
+          fill="#A78BFA">
+
+    <animate attributeName="opacity"
+             values=".3;1;.3"
+             dur="3s"
+             repeatCount="indefinite"/>
+
+  </circle>
+
+  <!-- Metadata -->
+
+  <text x="1195" y="37"
+        text-anchor="end"
+        font-family="monospace"
+        font-size="16"
+        letter-spacing="3"
+        fill="#94A3B8">AFFILIATIONS</text>
+
+  <!-- Divider -->
+
+  <rect y="72" width="1200" height="1.5"
+        fill="url(#divider)" opacity=".65"/>
+
+  <rect y="71" width="125" height="3"
+        rx="1.5" fill="url(#accent)"/>
+
+  <!-- Scanning light -->
+
+  <rect x="-160" y="71"
+        width="160" height="3"
+        fill="url(#scan)">
+
+    <animate attributeName="x"
+             from="-160"
+             to="1200"
+             dur="7s"
+             repeatCount="indefinite"/>
+
+  </rect>
+
+</svg>
