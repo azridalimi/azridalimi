@@ -1,199 +1,415 @@
-<h1 align="center">Hi 👋, I'm Muhammad Azri</h1>
-<h3 align="center">Computer Science Student @ UTM | Aspiring Data Engineer | STEM Innovator & Co-Creator of AEROVISION SMART FARMING</h3>
-
 <p align="center">
-  <a href="https://www.linkedin.com/in/muhammad-azri-224b6241a/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/azridalimi">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://azridalimi.github.io/">
-    <img src="https://img.shields.io/badge/e--Portfolio-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white" alt="e-Portfolio" />
-  </a>
-  <img src="https://img.shields.io/badge/📍_Selangor,_Malaysia-555555?style=for-the-badge" alt="Location" />
+  <img src="./assets/hero.svg" width="100%" alt="Muhammad Azri — Data Engineering, IoT and Sustainable Innovation" />
 </p>
 
 <p align="center">
-  <img src="assets/mnrb-logo.png" alt="MNRB Holdings Berhad" title="MNRB Holdings Berhad — Scholarship" height="45" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="assets/myso-logo.jpg" alt="Malaysia Young Scientists Organisation (MYSO)" title="Malaysia Young Scientists Organisation (MYSO)" height="55" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="assets/aws-academy-logo.png" alt="AWS Academy" title="AWS Academy" height="35" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="assets/wysii-logo.png" alt="World Youth STEM Invention Innovation (WYSII)" title="World Youth STEM Invention Innovation (WYSII)" height="45" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="assets/favoriot-logo.png" alt="FAVORIOT" title="FAVORIOT" height="30" />
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://inotechstudio.com/"><img src="assets/inotech-logo.png" alt="Inotech Studio" title="Inotech Studio" height="45" /></a>
-  &nbsp;&nbsp;&nbsp;
-  <img src="assets/persaka-logo.png" alt="PERSAKA — Persatuan Mahasiswa Sains Komputer" title="PERSAKA — Persatuan Mahasiswa Sains Komputer, UTM" height="35" />
+  <a href="https://azridalimi.github.io/"><strong>Portfolio ↗</strong></a>
+  &nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/muhammad-azri-224b6241a/"><strong>LinkedIn ↗</strong></a>
+  &nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/azridalimi/azridalimi.github.io/blob/main/ACTIVITY_LOG.md"><strong>Activity Journal ↗</strong></a>
 </p>
 
----
+<br />
 
-### 🙋 About Me
+## `01` &nbsp; Profile
 
-- 🎓 Studying **Bachelor of Computer Science (Data Engineering) with Honours** at **Universiti Teknologi Malaysia (UTM)**
-- 🏅 **MNRB Scholarship Fund** recipient (MNRB Holdings Berhad)
-- 🌾 Co-creator of **AEROVISION SMART FARMING**, an IoT smart-farming innovation
-- 📊 Aspiring **Data Engineer**, interested in data pipelines, visualization and cloud computing
-- 🤝 Committee Member at **[Inotech Studio](https://inotechstudio.com/) Community**, member of **PERSAKA** and **FAVORIOT**
+I'm **Muhammad Azri**, a Computer Science student at Universiti Teknologi Malaysia, specialising in Data Engineering.
 
-### 🎓 Education
+I'm interested in how data moves from physical sensors to intelligent systems — and how those systems can solve real-world problems in agriculture, sustainability and everyday life.
 
-| Institution | Programme | Period |
-|---|---|---|
-| **Universiti Teknologi Malaysia** | Bachelor in Computer Science (Data Engineering) with Honours | Oct 2026 – Present |
-| **Kolej Matrikulasi Perak** | Matriculation, Computer Science — **CGPA 4.00** | Jun 2025 – Apr 2026 |
+My work brings together **data engineering, connected hardware and applied research**.
 
-> At matriculation I was a **PAL Leader (Supremo Mathematic)**. I ran peer-to-peer learning sessions in Mathematics and STEM subjects and helped classmates work through complex analytical problems.
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <sub>EDUCATION</sub>
+      <h3>UTM</h3>
+      Computer Science<br />
+      <sub>Data Engineering (Hons)</sub>
+    </td>
+    <td width="33%" valign="top">
+      <sub>RECOGNITION</sub>
+      <h3>MNRB Scholar</h3>
+      Scholarship Fund<br />
+      <sub>Since June 2025</sub>
+    </td>
+    <td width="33%" valign="top">
+      <sub>BASED IN</sub>
+      <h3>Malaysia</h3>
+      Selangor<br />
+      <sub>UTC +08:00</sub>
+    </td>
+  </tr>
+</table>
 
-### 💼 Experience & Involvement
+<br />
 
-- **Committee Member**, [Inotech Studio](https://inotechstudio.com/) Community *(Nov 2026 – Present, Remote)*: Malaysian maker community and studio for 3D printing, microcontrollers, sensors and hands-on maker projects
-- **Member**, FAVORIOT *(Nov 2026 – Present)*
-- **Student Member**, Persatuan Mahasiswa Sains Komputer (PERSAKA), UTM *(Nov 2026 – Present)*
-- **Scholar**, MNRB Group *(Jun 2025 – Present)*
+## `02` &nbsp; Selected Work
 
-### 🚀 Projects
+> Exploring the intersection of physical systems and digital intelligence.
 
-| Project | Description | Link |
-|---|---|---|
-| 🌫️ **HazeShield Indoor Farm** | Smart air filtration & environmental monitoring system that protects indoor crops from transboundary haze (PM2.5). Team Verdanex entry for the **Global Sustainability Challenge 2026 (GSC26)** | [Website](https://azridalimi.github.io/hazeshield-website/) |
-| 🖨️ **Campus Print Shop Bill Calculator** | C++ group assignment for SCSE1013 Fundamental Programming Concepts, built with team **Kumpulun Enterprise**. I wrote the IPO (Input–Process–Output) table; teammates handled the pseudocode and flowchart | [Google Drive](https://drive.google.com/drive/folders/1y_1XJ5LJDWUpNqsBBFU08D_w8spSWEp-) |
-| 🗂️ **Perak Smart Attendance System (PSAS)** | Web-based attendance system for the Perak Inter-School Innovation Competition that replaces paper sign-in sheets. Has sign up / login, data import, participant search and printable reports (March attendance, male & female counts). Built with **PHP + MySQL (XAMPP)** using an iterative SDLC. Solo project for Database 2 (CD125), Kolej Matrikulasi Perak | — |
-| 🌱 **AV-INOFARMING (AeroVision)** | AI-integrated vertical aeroponic farm with sustainable CO₂ enrichment from yeast fermentation. Uses ESP32 + SCD40 sensors, IoT dashboard and an AI chatbot. Team **INOTECH** entry for **PPIPK 2025** | [Details](#-av-inofarming--ai-integrated-vertical-aeroponic-farming) |
+<br />
 
-<p align="center">
-  <img src="assets/verdanex-logo.png" alt="VERDANEX logo" width="180" />
-  <br />
-  <sub><b>VERDANEX</b> · <i>Innovating Today, Greening Tomorrow.</i></sub>
-</p>
+### 01 / HazeShield Indoor Farm
 
-#### 🌫️ HazeShield Indoor Farm — *Breathe Cleaner, Live Greener*
-
-> **A Smart Air Filtration and Environmental Monitoring System for Indoor Plants**
->
-> 🏆 Global Sustainability Challenge 2026 (GSC26) · 👥 Team **Verdanex**, Universiti Teknologi Malaysia
-> 🏷️ Green Technology Innovation & Smart Agriculture · IoT, Air Quality Monitoring & Controlled Agriculture
-
-**The problem:** In October 2026, transboundary haze from forest and peatland fires in Sumatra and Kalimantan pushed the Air Pollution Index (API) to unhealthy levels in 38 areas of Peninsular Malaysia. Haze cuts the sunlight plants need for photosynthesis, and fine PM2.5 particles settle on leaves. Farmers reported slower growth and lower vegetable yields.
-
-**The idea:** An indoor growing space where an ESP32 reads PM2.5, temperature and humidity sensors, then switches a fan that pushes air through a particle filter back to the plants. Every sensor reading is logged.
-
-**How we'll test it:** a leafy crop such as lettuce, grown under three conditions:
-1. No air filter
-2. Filter with a fixed-speed fan (manual control)
-3. Filter with an automatic fan triggered by the sensors
-
-We'll compare **PM2.5 levels, energy use, temperature, humidity, plant height and leaf count** to see whether the filtration is worth its cost. The estimated component cost is **~RM435**.
+<sub>ENVIRONMENTAL INTELLIGENCE &nbsp; / &nbsp; SMART AGRICULTURE &nbsp; / &nbsp; 2026</sub>
 
 <p align="center">
   <a href="https://azridalimi.github.io/hazeshield-website/">
-    <img src="assets/hazeshield-prototype.png" alt="HazeShield prototype" width="600" />
+    <img src="./assets/hazeshield-prototype.png" width="80%" alt="HazeShield Indoor Farm prototype" />
   </a>
 </p>
 
-**Prototype features**
-- 🟢 **PM2.5 monitoring** with a PMS5003 sensor
-- 🌀 **Auto fan control**: a 12V 80mm fan adjusts airflow based on air quality
-- 🌡️ **Temperature & humidity** readings from a DHT22 sensor
-- 🧽 **HEPA filter** (reusable / replaceable) for clean air
-- 📟 **Live display** on the top cover showing real-time sensor data
-- ⚡ **Energy-efficient**, compact design (Ø100 mm × 200 mm)
+**An intelligent air filtration system designed to protect indoor crops from transboundary haze.**
 
-**Hardware:** `ESP32-S3` · `PMS5003` · `DHT22` · `12V Fan` · `HEPA Filter`
+HazeShield combines real-time environmental monitoring with automated filtration to investigate how air quality affects plant growth and energy consumption.
 
-#### 🌱 AV-INOFARMING — AI-Integrated Vertical Aeroponic Farming
+`ESP32-S3` `PMS5003` `DHT22` `HEPA` `Automation`
 
-> **with Sustainable CO₂ Enrichment**
->
-> 🏆 PPIPK 2025 · 👥 Team **INOTECH** · 🏷️ Physical Product / Digital Integration
+| | |
+|:---|:---|
+| **Team** | Verdanex |
+| **Programme** | Global Sustainability Challenge 2026 |
+| **Domain** | Green Technology & Smart Agriculture |
+| **Estimated cost** | RM435 |
 
-<p align="center">
-  <img src="assets/av-inofarming-prototype.jpg" alt="AV-INOFARMING prototype" height="320" />
-  &nbsp;
-  <img src="assets/av-inofarming-design.jpg" alt="AV-INOFARMING SketchUp design: CO2 dispenser, fan and aeroponic tower" height="320" />
-</p>
+**[Explore project ↗](https://azridalimi.github.io/hazeshield-website/)**
 
-**The problem:** Malaysia imports around 40% of its leafy greens, farmland is limited, and normal air (~400 ppm CO₂) limits how fast C₃ crops can photosynthesise.
+<details>
+<summary><strong>Technical architecture & experimental design</strong></summary>
 
-**The idea:** a vertical **aeroponic tower** that mists nutrients onto plant roots. A **yeast + sugar fermentation feeder** raises CO₂ to **700–1200 ppm**, and the ethanol by-product is diluted into a foliar spray, so nothing goes to waste.
+<br />
 
-**How it works**
-- 🧠 **ESP32** microcontroller controls the whole system
-- 🌡️ **SCD40** sensors measure CO₂, temperature and humidity; **ultrasonic** sensors check the water level
-- 💧 **Mist nozzles** deliver nutrients; **UV LEDs** support photosynthesis; a **fan** circulates air
-- ☁️ **IoT + AI dashboard** stores data in the cloud, shows it live and automatically adjusts CO₂, humidity, temperature and misting cycles
-- 🤖 **AI chatbot** gives users real-time support
+#### The challenge
 
-**Why it matters:** research cited in the report shows CO₂ enrichment can raise C₃ crop yields by 40–100%, and aeroponics uses up to 95% less water than soil farming. The project supports **SDG 2** (Zero Hunger), **SDG 9** (Industry & Innovation) and **SDG 13** (Climate Action).
+Transboundary haze reduces available sunlight and introduces fine particulate matter into growing environments, potentially affecting crop development.
 
-**Hardware:** `ESP32` · `SCD40` · `Ultrasonic Sensor` · `Mist Nozzles` · `UV LEDs` · `CO₂ Fermentation Feeder`
+#### System architecture
 
-### 🧠 Skills
+```mermaid
+flowchart LR
+    A[PM2.5 Sensor] --> C[ESP32-S3]
+    B[Temperature & Humidity] --> C
+    C --> D[Fan Controller]
+    D --> E[HEPA Filtration]
+    C --> F[Live Display]
+    C --> G[Data Logging]
+```
 
-<p>
-  <img src="https://img.shields.io/badge/Data_Engineering-4B32C3?style=flat-square" />
-  <img src="https://img.shields.io/badge/Data_Visualization-F2994A?style=flat-square" />
-  <img src="https://img.shields.io/badge/Cloud_Computing-2D9CDB?style=flat-square" />
-  <img src="https://img.shields.io/badge/IoT_/_Smart_Technologies-27AE60?style=flat-square" />
-  <img src="https://img.shields.io/badge/Smart_Farming-6FCF97?style=flat-square" />
-  <img src="https://img.shields.io/badge/Research_&_Development-9B51E0?style=flat-square" />
-  <img src="https://img.shields.io/badge/Problem_Solving-EB5757?style=flat-square" />
-  <img src="https://img.shields.io/badge/Presentation_&_Pitching-F2C94C?style=flat-square" />
-  <img src="https://img.shields.io/badge/IP_/_Copyright_Management-828282?style=flat-square" />
-</p>
+#### Hardware
 
-### 🛠️ Languages & Tools
+| Component | Function |
+|:---|:---|
+| ESP32-S3 | Central processing |
+| PMS5003 | Particulate monitoring |
+| DHT22 | Temperature and humidity |
+| 12V 80mm Fan | Controlled airflow |
+| HEPA Filter | Particle filtration |
+| Live Display | Environmental readings |
 
-<p>
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/XAMPP-FB7A24?style=flat-square&logo=xampp&logoColor=white" alt="XAMPP" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white" alt="GitHub Copilot" />
-  <img src="https://img.shields.io/badge/Replit-F26207?style=flat-square&logo=replit&logoColor=white" alt="Replit" />
-  <img src="https://img.shields.io/badge/Adobe_Express-FF0000?style=flat-square&logo=adobe&logoColor=white" alt="Adobe Express" />
-</p>
+#### Experimental design
 
-### 📈 GitHub Stats
+The proposed evaluation compares three growing conditions:
+
+- Unfiltered environment
+- Fixed-speed filtration
+- Sensor-triggered automatic filtration
+
+Evaluation metrics include PM2.5 concentration, energy consumption,
+temperature, humidity, plant height and leaf count.
+
+**Form factor:** Ø100 mm × 200 mm
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=azridalimi&show_icons=true" alt="GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=azridalimi&layout=compact" alt="Top languages" height="165" />
+  <img src="./assets/verdanex-logo.png" width="150" alt="Verdanex" />
+  <br />
+  <sub>Innovating Today, Greening Tomorrow.</sub>
+</p>
+
+</details>
+
+<br />
+
+---
+
+<br />
+
+### 02 / AeroVision — AV-INOFARMING
+
+<sub>CONNECTED AGRICULTURE &nbsp; / &nbsp; AI & IoT &nbsp; / &nbsp; 2025</sub>
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="./assets/av-inofarming-prototype.jpg" width="100%" alt="AeroVision prototype" />
+      <br />
+      <sub>01 — Physical Prototype</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="./assets/av-inofarming-design.jpg" width="100%" alt="AeroVision SketchUp design" />
+      <br />
+      <sub>02 — Engineering Design</sub>
+    </td>
+  </tr>
+</table>
+
+**An AI-integrated vertical aeroponic farming system with sustainable CO₂ enrichment.**
+
+As a co-creator of AeroVision, I worked with Team INOTECH on a smart farming concept that brings together environmental sensors, connected devices and cloud-based monitoring.
+
+`ESP32` `SCD40` `IoT` `Cloud Dashboard` `AI` `Aeroponics`
+
+| | |
+|:---|:---|
+| **Role** | Co-creator |
+| **Team** | INOTECH |
+| **Programme** | PPIPK 2025 |
+| **Category** | Physical Product / Digital Integration |
+
+<details>
+<summary><strong>System architecture & sustainability</strong></summary>
+
+<br />
+
+#### The challenge
+
+Limited agricultural land and resource constraints create a need for more space-efficient approaches to food production.
+
+#### System architecture
+
+```mermaid
+flowchart LR
+    A[Environmental Sensors] --> B[ESP32]
+    C[Water Level Sensor] --> B
+    B --> D[IoT Dashboard]
+    D --> E[Monitoring]
+    D --> F[AI Assistant]
+    B --> G[Environmental Control]
+```
+
+#### Core systems
+
+- Environmental monitoring
+- Water-level monitoring
+- Automated nutrient misting
+- Sustainable CO₂ enrichment
+- Cloud-based monitoring
+- AI-assisted user support
+
+#### Sustainable Development Goals
+
+| Goal | Focus |
+|:---|:---|
+| SDG 02 | Zero Hunger |
+| SDG 09 | Industry, Innovation and Infrastructure |
+| SDG 13 | Climate Action |
+
+</details>
+
+<br />
+
+### 03 / Additional Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### Perak Smart Attendance System
+
+<sub>DATABASE SYSTEMS / WEB DEVELOPMENT</sub>
+
+A digital attendance management system built for the Perak Inter-School Innovation Competition.
+
+Features participant registration, data import, search and printable reports.
+
+`PHP` `MySQL` `XAMPP`
+
+<sub>Solo Project · CD125 · KMPk</sub>
+
+</td>
+<td width="50%" valign="top">
+
+#### Campus Print Shop Calculator
+
+<sub>SOFTWARE FUNDAMENTALS / C++</sub>
+
+A collaborative programming assignment focused on billing calculations and structured problem-solving.
+
+My contribution was the Input–Process–Output specification.
+
+`C++` `IPO` `Problem Solving`
+
+[View documentation ↗](https://drive.google.com/drive/folders/1y_1XJ5LJDWUpNqsBBFU08D_w8spSWEp-)
+
+</td>
+</tr>
+</table>
+
+<br />
+
+## `03` &nbsp; Technology Ecosystem
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,php,mysql,git,github&theme=dark&perline=5" alt="C++, PHP, MySQL, Git and GitHub" />
+</p>
+
+<br />
+
+| Domain | Technologies & Interests |
+|:---|:---|
+| **Programming** | C++ · PHP |
+| **Data & Databases** | MySQL · Data Visualisation · Data Pipelines |
+| **Connected Systems** | ESP32 · Environmental Sensors · IoT |
+| **Development** | Git · GitHub · XAMPP · Replit |
+| **Creative Tools** | Adobe Express |
+| **Exploring** | Cloud Computing · Data Engineering |
+| **Beyond Code** | Research · Technical Pitching · IP Management |
+
+<br />
+
+## `04` &nbsp; Academic Journey
+
+### Universiti Teknologi Malaysia
+
+`OCT 2026 — PRESENT`
+
+**Bachelor of Computer Science (Data Engineering) with Honours**
+
+Focusing on the foundations of computer science, data management and engineering.
+
+<br />
+
+### Kolej Matrikulasi Perak
+
+`JUN 2025 — APR 2026`
+
+**Matriculation Programme — Computer Science**
+
+| Academic Performance | Leadership |
+|:---|:---|
+| **4.00 / 4.00** | PAL Leader |
+| Cumulative GPA | Supremo Mathematic |
+
+Facilitated peer-assisted learning sessions in Mathematics and STEM, helping students approach complex analytical problems.
+
+<br />
+
+## `05` &nbsp; Community & Affiliations
+
+<p align="center">
+  <img src="./assets/mnrb-logo.png" height="40" alt="MNRB Holdings Berhad" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="./assets/inotech-logo.png" height="40" alt="Inotech Studio" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="./assets/favoriot-logo.png" height="30" alt="FAVORIOT" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="./assets/persaka-logo.png" height="35" alt="PERSAKA" />
+</p>
+
+<br />
+
+| Organisation | Capacity | Since |
+|:---|:---|:---|
+| [Inotech Studio](https://inotechstudio.com/) | Committee Member | Nov 2026 |
+| FAVORIOT | Member | Nov 2026 |
+| PERSAKA UTM | Student Member | Nov 2026 |
+| MNRB Group | Scholarship Recipient | Jun 2025 |
+
+<details>
+<summary><strong>Additional organisations & programmes</strong></summary>
+
+<br />
+
+<p align="center">
+  <img src="./assets/myso-logo.jpg" height="50" alt="MYSO" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="./assets/aws-academy-logo.png" height="35" alt="AWS Academy" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="./assets/wysii-logo.png" height="45" alt="WYSII" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=azridalimi" alt="GitHub streak" />
+  <sub>
+    Malaysia Young Scientists Organisation · AWS Academy · WYSII
+  </sub>
 </p>
 
-### 📊 Contribution Activity Graph
+</details>
+
+<br />
+
+## `06` &nbsp; GitHub Telemetry
+
+<p align="center">
+  <img
+    width="49%"
+    src="https://github-readme-stats.vercel.app/api?username=azridalimi&show_icons=true&hide_border=true&bg_color=0B1120&title_color=22D3EE&text_color=94A3B8&icon_color=A78BFA&ring_color=818CF8&border_radius=16"
+    alt="GitHub statistics"
+  />
+  <img
+    width="49%"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=azridalimi&layout=compact&hide_border=true&bg_color=0B1120&title_color=22D3EE&text_color=94A3B8&border_radius=16"
+    alt="Most used languages"
+  />
+</p>
+
+<p align="center">
+  <img
+    width="70%"
+    src="https://streak-stats.demolab.com?user=azridalimi&hide_border=true&background=0B1120&ring=818CF8&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=A78BFA&currStreakNum=F1F5F9&sideNums=F1F5F9&dates=94A3B8&stroke=334155&border_radius=16"
+    alt="GitHub contribution streak"
+  />
+</p>
+
+<br />
+
+#### Contribution Activity
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/azridalimi/azridalimi/output/github-contribution-grid-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/azridalimi/azridalimi/output/github-contribution-grid-snake.svg" alt="Contribution activity graph" width="100%" />
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/azridalimi/azridalimi/output/github-contribution-grid-snake-dark.svg"
+    />
+    <img
+      src="https://raw.githubusercontent.com/azridalimi/azridalimi/output/github-contribution-grid-snake.svg"
+      width="100%"
+      alt="Animated GitHub contribution graph"
+    />
   </picture>
 </p>
 
-### ⚡ Activity Log
+<details>
+<summary><strong>Recent development activity</strong></summary>
+
+<br />
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#1](https://github.com/azridalimi/azridalimi.github.io/issues/1) in [azridalimi/azridalimi.github.io](https://github.com/azridalimi/azridalimi.github.io)
-2. ℹ️ Assigned issue [#1](https://github.com/azridalimi/azridalimi.github.io/issues/1) in [azridalimi/azridalimi.github.io](https://github.com/azridalimi/azridalimi.github.io)
-3. ❗ Opened issue [#1](https://github.com/azridalimi/azridalimi.github.io/issues/1) in [azridalimi/azridalimi.github.io](https://github.com/azridalimi/azridalimi.github.io)
-4. 🎉 Merged PR [#2](https://github.com/azridalimi/SCSE-1013/pull/2) in [azridalimi/SCSE-1013](https://github.com/azridalimi/SCSE-1013)
+1. Closed issue [#1](https://github.com/azridalimi/azridalimi.github.io/issues/1) in [azridalimi.github.io](https://github.com/azridalimi/azridalimi.github.io)
+2. Assigned issue [#1](https://github.com/azridalimi/azridalimi.github.io/issues/1) in [azridalimi.github.io](https://github.com/azridalimi/azridalimi.github.io)
+3. Opened issue [#1](https://github.com/azridalimi/azridalimi.github.io/issues/1) in [azridalimi.github.io](https://github.com/azridalimi/azridalimi.github.io)
+4. Merged PR [#2](https://github.com/azridalimi/SCSE-1013/pull/2) in [SCSE-1013](https://github.com/azridalimi/SCSE-1013)
 <!--END_SECTION:activity-->
 
-<sub>🔄 This log updates automatically every 6 hours from my public GitHub activity.</sub>
+<sub>Automatically generated from public GitHub activity.</sub>
 
-### 📫 Connect With Me
+</details>
 
-- 🌐 e-Portfolio: [azridalimi.github.io](https://azridalimi.github.io/) · [📒 Activity Log](https://github.com/azridalimi/azridalimi.github.io/blob/main/ACTIVITY_LOG.md)
-- 💼 LinkedIn: [muhammad-azri-224b6241a](https://www.linkedin.com/in/muhammad-azri-224b6241a/)
+<br />
 
-Let's connect!
+## `07` &nbsp; Connect
+
+I'm interested in conversations around data engineering, IoT, sustainable technology and collaborative STEM innovation.
+
+<p align="center">
+  <a href="https://azridalimi.github.io/"><strong>Explore my portfolio ↗</strong></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/muhammad-azri-224b6241a/"><strong>Connect on LinkedIn ↗</strong></a>
+</p>
+
+<br />
+
+<p align="center">
+  <img src="./assets/footer.svg" width="100%" alt="Designed around data. Driven by curiosity." />
+</p>
