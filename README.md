@@ -3,14 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://azridalimi.github.io/"><strong>Portfolio ↗</strong></a>
-  &nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/muhammad-azri-224b6241a/"><strong>LinkedIn ↗</strong></a>
-  &nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/azridalimi/azridalimi.github.io/blob/main/ACTIVITY_LOG.md"><strong>Activity Journal ↗</strong></a>
+  <a href="https://azridalimi.github.io/"><img src="./assets/portfolio.svg" width="31%" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/muhammad-azri-224b6241a/"><img src="./assets/linkedin.svg" width="31%" alt="LinkedIn" /></a>
+  <a href="https://github.com/azridalimi/azridalimi.github.io/blob/main/ACTIVITY_LOG.md"><img src="./assets/journal.svg" width="31%" alt="Activity Journal" /></a>
 </p>
-
-<br />
 
 ## `01` &nbsp; Profile
 
