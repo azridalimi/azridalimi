@@ -547,26 +547,107 @@ My teammates contributed the pseudocode and flowchart.
 
 <br />
 
-## `03` &nbsp; Technology Ecosystem
+<!-- ═══════════ 03 TECHNOLOGY ECOSYSTEM ═══════════ -->
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,php,mysql,git,github&theme=dark&perline=5" alt="C++, PHP, MySQL, Git and GitHub" />
+  <img
+    src="./assets/section-technology.svg"
+    width="100%"
+    alt="03 — Technology Ecosystem"
+  />
 </p>
 
+My technical interests span **software development, database systems and connected hardware**, with a growing focus on cloud-based data engineering.
+
+<!-- ────────── TECHNOLOGY NETWORK ────────── -->
+
+<p align="center">
+  <img
+    src="./assets/technology-network.svg"
+    width="100%"
+    alt="AZR Technology Network — C++, PHP, MySQL, ESP32, Git and GitHub"
+  />
+</p>
+
+<!-- ────────── TECHNOLOGY DASHBOARD ────────── -->
+
+<p align="center">
+  <img
+    src="./assets/technology-dashboard.svg"
+    width="100%"
+    alt="Development: C++, PHP, Git and GitHub. Data Systems: MySQL and Visualisation. Connected Systems: ESP32 and IoT. Exploring: Cloud Computing and Data Pipelines."
+  />
+</p>
+
+<!-- ────────── TECHNICAL DETAILS ────────── -->
+
+<details>
+<summary><strong>01 &nbsp; / &nbsp; Languages & Technologies</strong></summary>
+
 <br />
 
-| Domain | Technologies & Interests |
+| Technology | Application |
 |:---|:---|
-| **Programming** | C++ · PHP |
-| **Data & Databases** | MySQL · Data Visualisation · Data Pipelines |
-| **Connected Systems** | ESP32 · Environmental Sensors · IoT |
-| **Development** | Git · GitHub · XAMPP · Replit |
-| **Creative Tools** | Adobe Express |
-| **Exploring** | Cloud Computing · Data Engineering |
-| **Beyond Code** | Research · Technical Pitching · IP Management |
+| `C++` | Programming fundamentals and computational logic |
+| `PHP` | Server-side web development |
+| `MySQL` | Relational database management |
+| `ESP32` | Embedded systems and IoT applications |
+| `Git` | Version control |
+| `GitHub` | Repository management and collaboration |
+
+</details>
+
+<details>
+<summary><strong>02 &nbsp; / &nbsp; Development Environment</strong></summary>
 
 <br />
 
+| Tool | Purpose |
+|:---|:---|
+| XAMPP | Local web development |
+| GitHub Copilot | AI-assisted development |
+| Replit | Online development environment |
+| Adobe Express | Visual communication and creative design |
+
+</details>
+
+<details>
+<summary><strong>03 &nbsp; / &nbsp; Beyond Code</strong></summary>
+
+<br />
+
+My experience extends beyond programming into applied research, technical communication and STEM innovation.
+
+- Research and development
+- Technical presentation and pitching
+- Smart agriculture innovation
+- Problem-solving and analytical thinking
+- Intellectual property and copyright management
+- Peer-assisted learning
+- Collaborative project development
+
+</details>
+
+<details>
+<summary><strong>04 &nbsp; / &nbsp; Current Learning Focus</strong></summary>
+
+<br />
+
+I'm developing my foundations in data engineering, with a particular interest in how data travels from physical devices to analytical systems.
+
+| Area | Learning Interest |
+|:---|:---|
+| Data Engineering | Data collection, transformation and integration |
+| Cloud Computing | Cloud-based storage and processing |
+| Data Visualisation | Turning raw information into meaningful insights |
+| Internet of Things | Connected devices and environmental monitoring |
+| Data Pipelines | Automated data movement and processing |
+
+My long-term goal is to connect the physical and digital worlds through reliable, scalable data systems.
+
+</details>
+
+<br />
 ## `04` &nbsp; Academic Journey
 
 ### Universiti Teknologi Malaysia
