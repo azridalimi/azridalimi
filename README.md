@@ -1,6 +1,25 @@
+<!--
+  ╔══════════════════════════════════════════════╗
+  ║                                              ║
+  ║     N E X U S   /   A Z R I D A L I M I     ║
+  ║                                              ║
+  ║     Personal Engineering Portfolio           ║
+  ║     Muhammad Azri                            ║
+  ║                                              ║
+  ╚══════════════════════════════════════════════╝
+-->
+
+<!-- ═══════════════ HERO ═══════════════ -->
+
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Muhammad Azri — Data Engineering, IoT and Sustainable Innovation" />
+  <img
+    src="./assets/hero.svg"
+    width="100%"
+    alt="Muhammad Azri — Data Engineering, IoT and Sustainable Innovation"
+  />
 </p>
+
+<!-- ════════════ NAVIGATION ════════════ -->
 
 <p align="center">
   <a href="https://azridalimi.github.io/"><img src="./assets/portfolio.svg" width="31%" alt="Portfolio" /></a>
@@ -8,28 +27,30 @@
   <a href="https://github.com/azridalimi/azridalimi.github.io/blob/main/ACTIVITY_LOG.md"><img src="./assets/journal.svg" width="31%" alt="Activity Journal" /></a>
 </p>
 
-<!-- ───────────────────────────────────────────── -->
-<!-- 01 / PROFILE                                 -->
-<!-- ───────────────────────────────────────────── -->
+<!-- ════════════ 01 PROFILE ════════════ -->
 
 <p align="center">
-  <img src="./assets/section-profile.svg"
-       width="100%"
-       alt="01 — Profile" />
+  <img
+    src="./assets/section-profile.svg"
+    width="100%"
+    alt="01 — Profile"
+  />
 </p>
 
 ### From sensors to systems. From data to impact.
 
 I'm **Muhammad Azri**, a Computer Science student at **Universiti Teknologi Malaysia (UTM)**, specialising in Data Engineering.
 
-My interest in technology starts with a simple question: *how can we turn real-world data into meaningful decisions?*
+My journey into technology began with a curiosity about how physical devices interact with the digital world. Today, that curiosity drives my interest in **data pipelines, connected systems and cloud computing**.
 
-From monitoring air quality to developing intelligent farming systems, I explore how **connected devices, data pipelines and cloud technologies** can address real-world sustainability challenges.
+Through projects like **AeroVision** and **HazeShield**, I explore how environmental data can inform better decisions in agriculture and sustainability.
 
 <p align="center">
-  <img src="./assets/profile-dashboard.svg"
-       width="100%"
-       alt="UTM Computer Science (Data Engineering) with Honours · MNRB Scholar since June 2025 · Selangor, Malaysia (UTC+08:00)" />
+  <img
+    src="./assets/profile-dashboard.svg"
+    width="100%"
+    alt="UTM Computer Science (Data Engineering) with Honours · MNRB Scholar since June 2025 · Selangor, Malaysia (UTC+08:00)"
+  />
 </p>
 
 <br />
