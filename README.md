@@ -241,60 +241,119 @@ The objective is to evaluate whether automated filtration provides measurable be
 
 <br />
 
-<!-- ────────── PROJECT 002 / AEROVISION ────────── -->
+<p align="center">
+  <img
+    src="./assets/aerovision-banner.svg"
+    width="100%"
+    alt="AeroVision — Intelligent Vertical Agriculture, Team INOTECH, PPIPK 2025"
+  />
+</p>
 
-### 02 / AeroVision — AV-INOFARMING
+### AeroVision — AV-INOFARMING
 
-<sub>CONNECTED AGRICULTURE &nbsp; / &nbsp; AI & IoT &nbsp; / &nbsp; 2025</sub>
+**Can vertical aeroponic systems and sustainable CO₂ enrichment accelerate plant growth?**
 
-<table>
+As a co-creator of AeroVision, I worked with **Team INOTECH** on an AI-integrated farming system that combines environmental sensing, nutrient misting, cloud monitoring and sustainable CO₂ enrichment.
+
+<p align="center">
+  <img
+    src="./assets/aerovision-metrics.svg"
+    width="100%"
+    alt="Role: Co-Creator · Platform: ESP32 · Domain: AgriTech"
+  />
+</p>
+
+<table width="100%">
   <tr>
-    <td align="center" width="50%">
-      <img src="./assets/av-inofarming-prototype.jpg" width="100%" alt="AeroVision prototype" />
-      <br />
-      <sub>01 — Physical Prototype</sub>
-    </td>
-    <td align="center" width="50%">
-      <img src="./assets/av-inofarming-design.jpg" width="100%" alt="AeroVision SketchUp design" />
-      <br />
-      <sub>02 — Engineering Design</sub>
-    </td>
+    <td width="50%" align="center">
+
+<img src="./assets/prototype.svg" width="80%" alt="Physical Prototype" />
+
+<img src="./assets/av-inofarming-prototype.jpg" width="100%" alt="AeroVision physical prototype" />
+
+<sub>FIG. 02 — AEROVISION PHYSICAL PROTOTYPE</sub>
+
+</td>
+<td width="50%" align="center">
+
+<img src="./assets/design.svg" width="80%" alt="Engineering Design" />
+
+<img src="./assets/av-inofarming-design.jpg" width="100%" alt="AeroVision SketchUp design" />
+
+<sub>FIG. 03 — ENGINEERING DESIGN & SYSTEM LAYOUT</sub>
+
+</td>
   </tr>
 </table>
 
-**An AI-integrated vertical aeroponic farming system with sustainable CO₂ enrichment.**
-
-As a co-creator of AeroVision, I worked with Team INOTECH on a smart farming concept that brings together environmental sensors, connected devices and cloud-based monitoring.
-
-`ESP32` `SCD40` `IoT` `Cloud Dashboard` `AI` `Aeroponics`
-
-| | |
-|:---|:---|
-| **Role** | Co-creator |
-| **Team** | INOTECH |
-| **Programme** | PPIPK 2025 |
-| **Category** | Physical Product / Digital Integration |
-
 <details>
-<summary><strong>System architecture & sustainability</strong></summary>
+<summary><strong>01 &nbsp; / &nbsp; Problem Statement</strong></summary>
 
 <br />
 
-#### The challenge
-
 Limited agricultural land and resource constraints create a need for more space-efficient approaches to food production.
 
-#### System architecture
+AeroVision investigates whether vertical aeroponics and controlled environmental enrichment can improve growing efficiency compared to traditional soil-based farming.
+
+</details>
+
+<details>
+<summary><strong>02 &nbsp; / &nbsp; System Architecture</strong></summary>
+
+<br />
+
+The ESP32 acts as the central controller, managing environmental inputs and delivering automated environmental adjustments through the monitoring system.
 
 ```mermaid
 flowchart LR
-    A[Environmental Sensors] --> B[ESP32]
-    C[Water Level Sensor] --> B
-    B --> D[IoT Dashboard]
-    D --> E[Monitoring]
-    D --> F[AI Assistant]
-    B --> G[Environmental Control]
+
+    A["Environmental Sensors"]
+    B["Water Level Sensor"]
+    C{{"ESP32"}}
+    D["Nutrient Misting"]
+    E["Environmental Control"]
+    F["IoT Dashboard"]
+    G["Cloud Storage"]
+    H["AI Assistant"]
+
+    A --> C
+    B --> C
+    C --> D
+    C --> E
+    C --> F
+    F --> G
+    F --> H
+
+    classDef sensor fill:#102A36,stroke:#2DD4BF,stroke-width:2px,color:#E2E8F0
+    classDef core fill:#1E1B4B,stroke:#A78BFA,stroke-width:2px,color:#F1F5F9
+    classDef output fill:#102A28,stroke:#34D399,stroke-width:2px,color:#E2E8F0
+    classDef cloud fill:#172554,stroke:#60A5FA,stroke-width:2px,color:#E2E8F0
+
+    class A,B sensor
+    class C core
+    class D,E output
+    class F,G,H cloud
+
+    linkStyle default stroke:#5EEAD4,stroke-width:2px
 ```
+
+</details>
+
+<details>
+<summary><strong>03 &nbsp; / &nbsp; Hardware & Core Systems</strong></summary>
+
+<br />
+
+#### Hardware
+
+| Component | Function |
+|:---|:---|
+| `ESP32` | Central processing |
+| `SCD40` | CO₂, temperature and humidity |
+| `Ultrasonic Sensor` | Water level monitoring |
+| `Mist Nozzles` | Nutrient delivery |
+| `UV LEDs` | Lighting support |
+| `CO₂ Feeder` | Environmental enrichment |
 
 #### Core systems
 
@@ -303,7 +362,16 @@ flowchart LR
 - Automated nutrient misting
 - Sustainable CO₂ enrichment
 - Cloud-based monitoring
-- AI-assisted user support
+- AI-assisted support
+
+</details>
+
+<details>
+<summary><strong>04 &nbsp; / &nbsp; Sustainability</strong></summary>
+
+<br />
+
+AeroVision explores more resource-efficient approaches to agriculture through vertical space optimisation and precise resource delivery.
 
 #### Sustainable Development Goals
 
@@ -315,8 +383,21 @@ flowchart LR
 
 </details>
 
+<details>
+<summary><strong>05 &nbsp; / &nbsp; Team & Programme</strong></summary>
+
 <br />
 
+| | |
+|:---|:---|
+| Team | INOTECH |
+| Programme | PPIPK 2025 |
+| Category | Physical Product / Digital Integration |
+| Focus | Smart Agriculture & Sustainable Systems |
+
+</details>
+
+<br />
 ### 03 / Additional Projects
 
 <table>
