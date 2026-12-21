@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="320" height="76"
+     viewBox="0 0 320 76">
+
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#101C32"/>
+      <stop offset="1" stop-color="#0B1120"/>
+    </linearGradient>
+
+    <linearGradient id="border">
+      <stop stop-color="#60A5FA"/>
+      <stop offset=".5" stop-color="#1E3A8A"/>
+      <stop offset="1" stop-color="#334155"/>
+    </linearGradient>
+
+    <linearGradient id="light">
+      <stop stop-color="#60A5FA" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#BFDBFE"/>
+      <stop offset="1" stop-color="#60A5FA"
+            stop-opacity="0"/>
+    </linearGradient>
+
+    <clipPath id="clip">
+      <rect x="2" y="2" width="316" height="72" rx="15"/>
+    </clipPath>
+  </defs>
+
+  <rect x="2" y="2"
+        width="316" height="72" rx="15"
+        fill="url(#bg)"
+        stroke="url(#border)"
+        stroke-width="1.3"/>
+
+  <g clip-path="url(#clip)">
+    <circle cx="42" cy="38" r="42"
+            fill="#60A5FA" opacity=".035"/>
+
+    <rect x="-90" y="72"
+          width="90" height="2"
+          fill="url(#light)">
+      <animate attributeName="x"
+               values="-90;320"
+               begin="1.3s"
+               dur="4s"
+               repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Icon background -->
+  <rect x="18" y="16"
+        width="44" height="44" rx="12"
+        fill="#60A5FA" fill-opacity=".08"
+        stroke="#60A5FA" stroke-opacity=".25"/>
+
+  <!-- LinkedIn icon -->
+  <g fill="#93C5FD">
+    <circle cx="31.5" cy="29" r="2.7"/>
+    <rect x="29" y="34" width="5" height="15" rx=".5"/>
+    <path d="M38 34 H43 V36
+             Q45 33 48 33
+             Q53 33 53 40
+             V49 H48 V41
+             Q48 37 45.5 37
+             Q43 37 43 41
+             V49 H38 Z"/>
+  </g>
+
+  <!-- Label -->
+  <text x="80" y="45"
+        font-family="monospace"
+        font-size="21"
+        font-weight="600"
+        letter-spacing="2"
+        fill="#E2E8F0">
+    LINKEDIN
+  </text>
+
+  <!-- Arrow -->
+  <g fill="none"
+     stroke="#93C5FD"
+     stroke-width="2"
+     stroke-linecap="round"
+     stroke-linejoin="round">
+    <path d="M272 46 L288 30"/>
+    <path d="M275 30 H288 V43"/>
+  </g>
+
+</svg>
