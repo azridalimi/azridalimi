@@ -358,3 +358,27 @@
           font-size="32"
           font-weight="700"
           fill="#F1F5F9">
+      Data Engineering
+    </text>
+
+    <text x="28" y="133"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="22"
+          fill="#CBD5E1">
+      Cloud Computing · Data Pipelines
+    </text>
+
+    <path d="M28 153 H555"
+          stroke="#334155"/>
+
+    <text x="28" y="179"
+          font-family="monospace"
+          font-size="15"
+          letter-spacing="1"
+          fill="#94A3B8">
+      CURRENT LEARNING FOCUS
+    </text>
+
+  </g>
+
+</svg>
