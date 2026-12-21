@@ -1,0 +1,563 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="560"
+     viewBox="0 0 1200 560"
+     role="img"
+     aria-labelledby="title desc">
+
+  <title id="title">AZR Technology Network</title>
+
+  <desc id="desc">
+    A visual representation of Muhammad Azri's technology
+    ecosystem featuring C++, PHP, MySQL, ESP32, Git and GitHub.
+  </desc>
+
+  <defs>
+
+    <!-- Background -->
+
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#070A12"/>
+      <stop offset=".5" stop-color="#0B1324"/>
+      <stop offset="1" stop-color="#10132B"/>
+    </linearGradient>
+
+    <linearGradient id="accent">
+      <stop stop-color="#67E8F9"/>
+      <stop offset=".5" stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+
+    <radialGradient id="coreGlow">
+      <stop stop-color="#6366F1" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#6366F1"
+            stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="cyanGlow">
+      <stop stop-color="#22D3EE" stop-opacity=".12"/>
+      <stop offset="1" stop-color="#22D3EE"
+            stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="purpleGlow">
+      <stop stop-color="#8B5CF6" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#8B5CF6"
+            stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="nodeBg" x2="1" y2="1">
+      <stop stop-color="#142139"/>
+      <stop offset="1" stop-color="#0C1426"/>
+    </linearGradient>
+
+    <pattern id="grid"
+             width="32" height="32"
+             patternUnits="userSpaceOnUse">
+
+      <path d="M32 0H0V32"
+            fill="none"
+            stroke="#94A3B8"
+            stroke-width=".6"
+            opacity=".12"/>
+
+    </pattern>
+
+    <clipPath id="clip">
+      <rect x="2" y="2"
+            width="1196" height="556" rx="25"/>
+    </clipPath>
+
+  </defs>
+
+  <g clip-path="url(#clip)">
+
+    <!-- Deep space background -->
+
+    <rect width="1200" height="560"
+          fill="url(#bg)"/>
+
+    <circle cx="600" cy="280" r="350"
+            fill="url(#coreGlow)"/>
+
+    <circle cx="140" cy="160" r="280"
+            fill="url(#cyanGlow)"/>
+
+    <circle cx="1080" cy="360" r="300"
+            fill="url(#purpleGlow)"/>
+
+    <rect width="1200" height="560"
+          fill="url(#grid)"/>
+
+    <!-- Background particles -->
+
+    <g fill="#A5B4FC">
+
+      <circle cx="405" cy="83" r="2">
+        <animate attributeName="opacity"
+                 values=".2;1;.2"
+                 dur="4s"
+                 repeatCount="indefinite"/>
+      </circle>
+
+      <circle cx="790" cy="465" r="2">
+        <animate attributeName="opacity"
+                 values="1;.2;1"
+                 dur="6s"
+                 repeatCount="indefinite"/>
+      </circle>
+
+      <circle cx="510" cy="445" r="2"/>
+      <circle cx="740" cy=" ninety" r="0"/>
+      <circle cx="740" cy="90" r="1.5"/>
+      <circle cx="355" cy="365" r="2"/>
+      <circle cx="840" cy="190" r="1.5"/>
+      <circle cx="80" cy="200" r="1.5"/>
+      <circle cx="1120" cy="370" r="2"/>
+
+    </g>
+
+    <!-- Header -->
+
+    <circle cx="38" cy="35" r="4"
+            fill="#22D3EE">
+
+      <animate attributeName="opacity"
+               values=".3;1;.3"
+               dur="3s"
+               repeatCount="indefinite"/>
+
+    </circle>
+
+    <text x="54" y="41"
+          font-family="monospace"
+          font-size="16"
+          letter-spacing="3"
+          fill="#94A3B8">
+      TECHNOLOGY NETWORK
+    </text>
+
+    <text x="1160" y="41"
+          text-anchor="end"
+          font-family="monospace"
+          font-size="15"
+          letter-spacing="2"
+          fill="#94A3B8">
+      FIG. 03 / NEXUS
+    </text>
+
+    <!-- ================================= -->
+    <!-- NETWORK CONNECTIONS               -->
+    <!-- ================================= -->
+
+    <g fill="none"
+       stroke="#475569"
+       stroke-width="1.5"
+       opacity=".6">
+
+      <path d="M310 125 H385 L500 240 H600"/>
+
+      <path d="M890 125 H815 L700 240 H600"/>
+
+      <path d="M310 280 H600"/>
+
+      <path d="M890 280 H600"/>
+
+      <path d="M310 435 H385 L500 320 H600"/>
+
+      <path d="M890 435 H815 L700 320 H600"/>
+
+    </g>
+
+    <!-- Animated data streams -->
+
+    <g fill="none"
+       stroke-width="2.5"
+       stroke-linecap="round"
+       stroke-dasharray="10 90">
+
+      <!-- C++ -->
+
+      <path d="M310 125 H385 L500 240 H600"
+            stroke="#60A5FA">
+
+        <animate attributeName="stroke-dashoffset"
+                 from="100" to="0"
+                 dur="3s"
+                 repeatCount="indefinite"/>
+
+      </path>
+
+      <!-- PHP -->
+
+      <path d="M890 125 H815 L700 240 H600"
+            stroke="#A78BFA">
+
+        <animate attributeName="stroke-dashoffset"
+                 from="100" to="0"
+                 dur="3.5s"
+                 repeatCount="indefinite"/>
+
+      </path>
+
+      <!-- MySQL -->
+
+      <path d="M310 280 H600"
+            stroke="#22D3EE">
+
+        <animate attributeName="stroke-dashoffset"
+                 from="100" to="0"
+                 dur="2.5s"
+                 repeatCount="indefinite"/>
+
+      </path>
+
+      <!-- ESP32 -->
+
+      <path d="M890 280 H600"
+            stroke="#2DD4BF">
+
+        <animate attributeName="stroke-dashoffset"
+                 from="100" to="0"
+                 dur="3s"
+                 repeatCount="indefinite"/>
+
+      </path>
+
+      <!-- Git -->
+
+      <path d="M310 435 H385 L500 320 H600"
+            stroke="#FB923C">
+
+        <animate attributeName="stroke-dashoffset"
+                 from="100" to="0"
+                 dur="3.8s"
+                 repeatCount="indefinite"/>
+
+      </path>
+
+      <!-- GitHub -->
+
+      <path d="M890 435 H815 L700 320 H600"
+            stroke="#CBD5E1">
+
+        <animate attributeName="stroke-dashoffset"
+                 from="100" to="0"
+                 dur="3.2s"
+                 repeatCount="indefinite"/>
+
+      </path>
+
+    </g>
+
+    <!-- Connection junctions -->
+
+    <g fill="#0B1324" stroke-width="2">
+
+      <circle cx="385" cy="125" r="5"
+              stroke="#60A5FA"/>
+
+      <circle cx="815" cy="125" r="5"
+              stroke="#A78BFA"/>
+
+      <circle cx="385" cy="435" r="5"
+              stroke="#FB923C"/>
+
+      <circle cx="815" cy="435" r="5"
+              stroke="#CBD5E1"/>
+
+      <circle cx="405" cy="280" r="5"
+              stroke="#22D3EE"/>
+
+      <circle cx="795" cy="280" r="5"
+              stroke="#2DD4BF"/>
+
+    </g>
+
+    <!-- ================================= -->
+    <!-- CENTRAL AZR CORE                   -->
+    <!-- ================================= -->
+
+    <g transform="translate(600 280)">
+
+      <!-- Ambient pulse -->
+
+      <circle r="180" fill="url(#coreGlow)">
+
+        <animate attributeName="r"
+                 values="150;190;150"
+                 dur="6s"
+                 repeatCount="indefinite"/>
+
+      </circle>
+
+      <!-- Outer orbit -->
+
+      <circle r="148"
+              fill="none"
+              stroke="#818CF8"
+              stroke-dasharray="2 8"
+              stroke-opacity=".5"/>
+
+      <circle r="132"
+              fill="none"
+              stroke="#64748B"
+              stroke-opacity=".3"/>
+
+      <!-- Rotating outer ring -->
+
+      <g>
+
+        <animateTransform
+          attributeName="transform"
+          type="rotate"
+          from="0"
+          to="360"
+          dur="35s"
+          repeatCount="indefinite"/>
+
+        <circle r="121"
+                fill="none"
+                stroke="#38BDF8"
+                stroke-width="2"
+                stroke-dasharray="95 25 8 18"
+                opacity=".8"/>
+
+        <circle cx="121" cy="0"
+                r="5"
+                fill="#67E8F9"/>
+
+        <circle cx="-121" cy="0"
+                r="3"
+                fill="#67E8F9"/>
+
+      </g>
+
+      <!-- Rotating inner ring -->
+
+      <g>
+
+        <animateTransform
+          attributeName="transform"
+          type="rotate"
+          from="360"
+          to="0"
+          dur="22s"
+          repeatCount="indefinite"/>
+
+        <circle r="102"
+                fill="none"
+                stroke="#A78BFA"
+                stroke-width="2"
+                stroke-dasharray="60 15 8 25"
+                opacity=".85"/>
+
+        <circle cx="0" cy="-102"
+                r="4"
+                fill="#C4B5FD"/>
+
+      </g>
+
+      <!-- Processor hexagon -->
+
+      <path d="M0 -90
+               L78 -45
+               L78 45
+               L0 90
+               L-78 45
+               L-78 -45 Z"
+            fill="#0D1730"
+            stroke="url(#accent)"
+            stroke-width="2.5"/>
+
+      <path d="M0 -79
+               L68 -39
+               L68 39
+               L0 79
+               L-68 39
+               L-68 -39 Z"
+            fill="none"
+            stroke="#818CF8"
+            stroke-opacity=".35"/>
+
+      <!-- Core identity -->
+
+      <text y="1"
+            text-anchor="middle"
+            font-family="Arial, Helvetica, sans-serif"
+            font-size="43"
+            font-weight="700"
+            letter-spacing="2"
+            fill="url(#accent)">
+        AZR
+      </text>
+
+      <text y="28"
+            text-anchor="middle"
+            font-family="monospace"
+            font-size="14"
+            letter-spacing="3"
+            fill="#94A3B8">
+        TECH CORE
+      </text>
+
+      <circle cy="-47" r="4"
+              fill="#2DD4BF">
+
+        <animate attributeName="opacity"
+                 values=".3;1;.3"
+                 dur="2.5s"
+                 repeatCount="indefinite"/>
+
+      </circle>
+
+    </g>
+
+    <!-- ================================= -->
+    <!-- NODE 01 / C++                     -->
+    <!-- ================================= -->
+
+    <g transform="translate(55 75)">
+
+      <rect width="255" height="100" rx="18"
+            fill="url(#nodeBg)"
+            stroke="#60A5FA"
+            stroke-opacity=".55"/>
+
+      <rect x="16" y="20"
+            width="60" height="60" rx="15"
+            fill="#60A5FA"
+            fill-opacity=".12"/>
+
+      <text x="46" y="57"
+            text-anchor="middle"
+            font-family="monospace"
+            font-size="22"
+            font-weight="700"
+            fill="#93C5FD">
+        C++
+      </text>
+
+      <text x="93" y="46"
+            font-family="Arial, Helvetica, sans-serif"
+            font-size="27"
+            font-weight="700"
+            fill="#F1F5F9">
+        C++
+      </text>
+
+      <text x="94" y="70"
+            font-family="monospace"
+            font-size="14"
+            letter-spacing="1"
+            fill="#93C5FD">
+        PROGRAMMING
+      </text>
+
+    </g>
+
+    <!-- ================================= -->
+    <!-- NODE 02 / PHP                     -->
+    <!-- ================================= -->
+
+    <g transform="translate(890 75)">
+
+      <rect width="255" height="100" rx="18"
+            fill="url(#nodeBg)"
+            stroke="#A78BFA"
+            stroke-opacity=".55"/>
+
+      <rect x="16" y="20"
+            width="60" height="60" rx="15"
+            fill="#A78BFA"
+            fill-opacity=".12"/>
+
+      <ellipse cx="46" cy="50"
+               rx="24" ry="15"
+               fill="none"
+               stroke="#C4B5FD"
+               stroke-width="1.5"/>
+
+      <text x="46" y="56"
+            text-anchor="middle"
+            font-family="Arial, Helvetica, sans-serif"
+            font-style="italic"
+            font-size="17"
+            font-weight="700"
+            fill="#C4B5FD">
+        php
+      </text>
+
+      <text x="93" y="46"
+            font-family="Arial, Helvetica, sans-serif"
+            font-size="27"
+            font-weight="700"
+            fill="#F1F5F9">
+        PHP
+      </text>
+
+      <text x="94" y="70"
+            font-family="monospace"
+            font-size="14"
+            letter-spacing="1"
+            fill="#C4B5FD">
+        BACKEND
+      </text>
+
+    </g>
+
+    <!-- ================================= -->
+    <!-- NODE 03 / MYSQL                   -->
+    <!-- ================================= -->
+
+    <g transform="translate(55 230)">
+
+      <rect width="255" height="100" rx="18"
+            fill="url(#nodeBg)"
+            stroke="#22D3EE"
+            stroke-opacity=".55"/>
+
+      <rect x="16" y="20"
+            width="60" height="60" rx="15"
+            fill="#22D3EE"
+            fill-opacity=".12"/>
+
+      <g transform="translate(46 50)"
+         fill="none"
+         stroke="#67E8F9"
+         stroke-width="2">
+
+        <ellipse cy="-12" rx="17" ry="7"/>
+
+        <path d="M-17 -12 V12
+                 C-17 22 17 22 17 12 V-12"/>
+
+        <path d="M-17 0
+                 C-17 10 17 10 17 0"/>
+
+      </g>
+
+      <text x="93" y="46"
+            font-family="Arial, Helvetica, sans-serif"
+            font-size="27"
+            font-weight="700"
+            fill="#F1F5F9">
+        MySQL
+      </text>
+
+      <text x="94" y="70"
+            font-family="monospace"
+            font-size="14"
+            letter-spacing="1"
+            fill="#67E8F9">
+        DATABASE
+      </text>
+
+    </g>
+
+    <!-- ================================= -->
+    <!-- NODE 04 / ESP32                   -->
+    <!-- ================================= -->
+
+    <g transform="translate(890 230)">
+
+      <rect width="255" 
