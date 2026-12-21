@@ -98,13 +98,43 @@ Transboundary haze reduces available sunlight and introduces fine particulate ma
 #### System architecture
 
 ```mermaid
+%%{init: {
+  "theme": "base",
+  "themeVariables": {
+    "primaryColor": "#101C2C",
+    "primaryTextColor": "#E2E8F0",
+    "primaryBorderColor": "#22D3EE",
+    "lineColor": "#60A5FA",
+    "secondaryColor": "#1E1B4B",
+    "tertiaryColor": "#0B1120",
+    "fontFamily": "monospace"
+  }
+}}%%
+
 flowchart LR
-    A[PM2.5 Sensor] --> C[ESP32-S3]
-    B[Temperature & Humidity] --> C
-    C --> D[Fan Controller]
-    D --> E[HEPA Filtration]
-    C --> F[Live Display]
-    C --> G[Data Logging]
+
+    A["PM2.5 Sensor"]
+    B["Temperature & Humidity"]
+    C["ESP32-S3"]
+    D["Fan Controller"]
+    E["HEPA Filtration"]
+    F["Live Display"]
+    G["Data Logging"]
+
+    A --> C
+    B --> C
+    C --> D
+    D --> E
+    C --> F
+    C --> G
+
+    classDef sensor fill:#102A36,stroke:#22D3EE,color:#E2E8F0
+    classDef core fill:#1E1B4B,stroke:#A78BFA,color:#F1F5F9
+    classDef output fill:#102A28,stroke:#2DD4BF,color:#E2E8F0
+
+    class A,B sensor
+    class C core
+    class D,E,F,G output
 ```
 
 #### Hardware
