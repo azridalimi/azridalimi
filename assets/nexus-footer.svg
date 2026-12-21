@@ -1,0 +1,364 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="330"
+     viewBox="0 0 1200 330">
+
+  <defs>
+
+    <!-- Background -->
+
+    <linearGradient id="background"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="100%">
+
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="50%" stop-color="#070A12"/>
+      <stop offset="100%" stop-color="#111027"/>
+
+    </linearGradient>
+
+    <!-- Primary gradient -->
+
+    <linearGradient id="primary">
+
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="45%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+
+    </linearGradient>
+
+    <!-- Text gradient -->
+
+    <linearGradient id="textGradient">
+
+      <stop offset="0%" stop-color="#67E8F9"/>
+      <stop offset="50%" stop-color="#93C5FD"/>
+      <stop offset="100%" stop-color="#C4B5FD"/>
+
+    </linearGradient>
+
+    <!-- Aurora fill -->
+
+    <linearGradient id="aurora"
+                    x1="0%" y1="0%"
+                    x2="0%" y2="100%">
+
+      <stop offset="0%"
+            stop-color="#22D3EE"
+            stop-opacity=".18"/>
+
+      <stop offset="100%"
+            stop-color="#8B5CF6"
+            stop-opacity="0"/>
+
+    </linearGradient>
+
+    <radialGradient id="light">
+
+      <stop offset="0%"
+            stop-color="#2563EB"
+            stop-opacity=".16"/>
+
+      <stop offset="100%"
+            stop-color="#2563EB"
+            stop-opacity="0"/>
+
+    </radialGradient>
+
+    <!-- Grid -->
+
+    <pattern id="grid"
+             width="40" height="40"
+             patternUnits="userSpaceOnUse">
+
+      <path d="M40 0 H0 V40"
+            stroke="#334155"
+            stroke-width=".7"
+            fill="none"
+            opacity=".2"/>
+
+    </pattern>
+
+    <!-- Divider -->
+
+    <linearGradient id="divider">
+
+      <stop offset="0%"
+            stop-color="#22D3EE"
+            stop-opacity=".2"/>
+
+      <stop offset="50%"
+            stop-color="#60A5FA"
+            stop-opacity=".7"/>
+
+      <stop offset="100%"
+            stop-color="#A78BFA"
+            stop-opacity=".2"/>
+
+    </linearGradient>
+
+    <clipPath id="panel">
+
+      <rect x="2" y="2"
+            width="1196" height="326"
+            rx="24"/>
+
+    </clipPath>
+
+  </defs>
+
+  <g clip-path="url(#panel)">
+
+    <!-- Main background -->
+
+    <rect width="1200" height="330"
+          fill="url(#background)"/>
+
+    <rect width="1200" height="330"
+          fill="url(#grid)"/>
+
+    <ellipse cx="600" cy="95"
+             rx="580" ry="250"
+             fill="url(#light)">
+
+      <animate attributeName="rx"
+               values="580;690;580"
+               dur="12s"
+               repeatCount="indefinite"/>
+
+    </ellipse>
+
+    <!-- Aurora background -->
+
+    <path d="M0 85
+             C200 10 350 135 600 75
+             C850 15 1000 125 1200 60
+             L1200 160 H0 Z"
+          fill="url(#aurora)">
+
+      <animate attributeName="d"
+               dur="12s"
+               repeatCount="indefinite"
+               values="
+               M0 85 C200 10 350 135 600 75 C850 15 1000 125 1200 60 L1200 160 H0 Z;
+               M0 55 C200 145 350 5 600 85 C850 155 1000 10 1200 90 L1200 160 H0 Z;
+               M0 85 C200 10 350 135 600 75 C850 15 1000 125 1200 60 L1200 160 H0 Z"/>
+
+    </path>
+
+    <!-- Waveform layer 01 -->
+
+    <path d="M0 85
+             C200 10 350 135 600 75
+             C850 15 1000 125 1200 60"
+          fill="none"
+          stroke="url(#primary)"
+          stroke-width="2.5">
+
+      <animate attributeName="d"
+               dur="12s"
+               repeatCount="indefinite"
+               values="
+               M0 85 C200 10 350 135 600 75 C850 15 1000 125 1200 60;
+               M0 55 C200 145 350 5 600 85 C850 155 1000 10 1200 90;
+               M0 85 C200 10 350 135 600 75 C850 15 1000 125 1200 60"/>
+
+    </path>
+
+    <!-- Waveform layer 02 -->
+
+    <path d="M0 65
+             C200 130 400 15 600 80
+             C800 145 1000 20 1200 85"
+          fill="none"
+          stroke="#22D3EE"
+          stroke-width="1.5"
+          opacity=".45">
+
+      <animate attributeName="d"
+               dur="10s"
+               repeatCount="indefinite"
+               values="
+               M0 65 C200 130 400 15 600 80 C800 145 1000 20 1200 85;
+               M0 95 C200 15 400 145 600 50 C800 5 1000 150 1200 65;
+               M0 65 C200 130 400 15 600 80 C800 145 1000 20 1200 85"/>
+
+    </path>
+
+    <!-- Waveform layer 03 -->
+
+    <path d="M0 100
+             C220 25 380 130 600 60
+             C820 5 980 135 1200 75"
+          fill="none"
+          stroke="#A78BFA"
+          stroke-width="1.5"
+          opacity=".55">
+
+      <animate attributeName="d"
+               dur="15s"
+               repeatCount="indefinite"
+               values="
+               M0 100 C220 25 380 130 600 60 C820 5 980 135 1200 75;
+               M0 50 C220 135 380 15 600 95 C820 145 980 15 1200 100;
+               M0 100 C220 25 380 130 600 60 C820 5 980 135 1200 75"/>
+
+    </path>
+
+    <!-- Secondary waveform -->
+
+    <path d="M0 75
+             C200 35 350 105 600 75
+             C850 45 1000 105 1200 75"
+          fill="none"
+          stroke="#60A5FA"
+          stroke-width="1"
+          stroke-dasharray="4 9"
+          opacity=".5">
+
+      <animate attributeName="stroke-dashoffset"
+               from="0"
+               to="-130"
+               dur="10s"
+               repeatCount="indefinite"/>
+
+    </path>
+
+    <!-- Data transmission particles -->
+
+    <circle r="4" fill="#67E8F9">
+
+      <animateMotion
+        path="M0 75 C200 35 350 105 600 75 C850 45 1000 105 1200 75"
+        dur="12s"
+        repeatCount="indefinite"/>
+
+    </circle>
+
+    <circle r="3" fill="#C4B5FD">
+
+      <animateMotion
+        path="M1200 75 C1000 105 850 45 600 75 C350 105 200 35 0 75"
+        dur="15s"
+        repeatCount="indefinite"/>
+
+    </circle>
+
+    <!-- Ambient particles -->
+
+    <g fill="#67E8F9">
+
+      <circle cx="105" cy="145" r="2"/>
+
+      <circle cx="245" cy="195" r="1.8">
+
+        <animate attributeName="opacity"
+                 values=".15;1;.15"
+                 dur="4s"
+                 repeatCount="indefinite"/>
+
+      </circle>
+
+      <circle cx="175" cy="235" r="1.5"/>
+
+      <circle cx="320" cy="120" r="1.5"/>
+
+    </g>
+
+    <g fill="#A78BFA">
+
+      <circle cx="1095" cy="145" r="2"/>
+
+      <circle cx="955" cy="195" r="1.8">
+
+        <animate attributeName="opacity"
+                 values=".15;1;.15"
+                 dur="5s"
+                 repeatCount="indefinite"/>
+
+      </circle>
+
+      <circle cx="1025" cy="235" r="1.5"/>
+
+      <circle cx="880" cy="120" r="1.5"/>
+
+    </g>
+
+    <!-- Personal tagline -->
+
+    <g text-anchor="middle"
+       font-family="Arial, Helvetica, sans-serif"
+       font-weight="bold">
+
+      <text x="600" y="168"
+            font-size="42"
+            letter-spacing=".5"
+            fill="#F1F5F9">From sensors to systems.</text>
+
+      <text x="600" y="221"
+            font-size="48"
+            letter-spacing=".5"
+            fill="url(#textGradient)">From data to impact.</text>
+
+    </g>
+
+    <!-- Lower divider -->
+
+    <path d="M45 258 H1155"
+          stroke="url(#divider)"
+          stroke-width="1.5"/>
+
+    <circle cx="600" cy="258" r="4"
+            fill="#67E8F9">
+
+      <animate attributeName="opacity"
+               values="1;.3;1"
+               dur="3s"
+               repeatCount="indefinite"/>
+
+    </circle>
+
+    <!-- Signature -->
+
+    <text x="45" y="300"
+          font-family="monospace"
+          font-size="17"
+          font-weight="bold"
+          letter-spacing="3"
+          fill="#CBD5E1">MUHAMMAD AZRI</text>
+
+    <!-- Monogram -->
+
+    <g transform="translate(600 293)">
+
+      <path d="M0 -11 L11 0 L0 11 L-11 0 Z"
+            fill="none"
+            stroke="url(#primary)"
+            stroke-width="2"/>
+
+      <path d="M0 -5 L5 0 L0 5 L-5 0 Z"
+            fill="#67E8F9"/>
+
+    </g>
+
+    <!-- Brand -->
+
+    <text x="1155" y="300"
+          text-anchor="end"
+          font-family="monospace"
+          font-size="17"
+          font-weight="bold"
+          letter-spacing="3"
+          fill="#A78BFA">AZR // NEXUS</text>
+
+  </g>
+
+  <!-- Border -->
+
+  <rect x="2" y="2"
+        width="1196" height="326"
+        rx="24"
+        fill="none"
+        stroke="#334155"
+        stroke-width="1.5"/>
+
+</svg>
