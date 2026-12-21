@@ -8,36 +8,29 @@
   <a href="https://github.com/azridalimi/azridalimi.github.io/blob/main/ACTIVITY_LOG.md"><img src="./assets/journal.svg" width="31%" alt="Activity Journal" /></a>
 </p>
 
-## `01` &nbsp; Profile
+<!-- ───────────────────────────────────────────── -->
+<!-- 01 / PROFILE                                 -->
+<!-- ───────────────────────────────────────────── -->
 
-I'm **Muhammad Azri**, a Computer Science student at Universiti Teknologi Malaysia, specialising in Data Engineering.
+<p align="center">
+  <img src="./assets/section-profile.svg"
+       width="100%"
+       alt="01 — Profile" />
+</p>
 
-I'm interested in how data moves from physical sensors to intelligent systems — and how those systems can solve real-world problems in agriculture, sustainability and everyday life.
+### From sensors to systems. From data to impact.
 
-My work brings together **data engineering, connected hardware and applied research**.
+I'm **Muhammad Azri**, a Computer Science student at **Universiti Teknologi Malaysia (UTM)**, specialising in Data Engineering.
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <sub>EDUCATION</sub>
-      <h3>UTM</h3>
-      Computer Science<br />
-      <sub>Data Engineering (Hons)</sub>
-    </td>
-    <td width="33%" valign="top">
-      <sub>RECOGNITION</sub>
-      <h3>MNRB Scholar</h3>
-      Scholarship Fund<br />
-      <sub>Since June 2025</sub>
-    </td>
-    <td width="33%" valign="top">
-      <sub>BASED IN</sub>
-      <h3>Malaysia</h3>
-      Selangor<br />
-      <sub>UTC +08:00</sub>
-    </td>
-  </tr>
-</table>
+My interest in technology starts with a simple question: *how can we turn real-world data into meaningful decisions?*
+
+From monitoring air quality to developing intelligent farming systems, I explore how **connected devices, data pipelines and cloud technologies** can address real-world sustainability challenges.
+
+<p align="center">
+  <img src="./assets/profile-dashboard.svg"
+       width="100%"
+       alt="UTM Computer Science (Data Engineering) with Honours · MNRB Scholar since June 2025 · Selangor, Malaysia (UTC+08:00)" />
+</p>
 
 <br />
 
