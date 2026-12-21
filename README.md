@@ -55,71 +55,94 @@ Through projects like **AeroVision** and **HazeShield**, I explore how environme
 
 <br />
 
-## `02` &nbsp; Selected Work
+<!-- ═══════════ 02 SELECTED WORK ═══════════ -->
 
-> Exploring the intersection of physical systems and digital intelligence.
+<p align="center">
+  <img
+    src="./assets/section-projects.svg"
+    width="100%"
+    alt="02 — Selected Work"
+  />
+</p>
 
-<br />
+A selection of projects exploring **data engineering, connected hardware and sustainable technology**.
 
-### 01 / HazeShield Indoor Farm
-
-<sub>ENVIRONMENTAL INTELLIGENCE &nbsp; / &nbsp; SMART AGRICULTURE &nbsp; / &nbsp; 2026</sub>
+<!-- ────────── PROJECT 001 / HAZESHIELD ────────── -->
 
 <p align="center">
   <a href="https://azridalimi.github.io/hazeshield-website/">
-    <img src="./assets/hazeshield-prototype.png" width="80%" alt="HazeShield Indoor Farm prototype" />
+    <img
+      src="./assets/hazeshield-banner.svg"
+      width="100%"
+      alt="HazeShield Indoor Farm — Team Verdanex, Global Sustainability Challenge 2026"
+    />
   </a>
 </p>
 
-**An intelligent air filtration system designed to protect indoor crops from transboundary haze.**
+### HazeShield Indoor Farm
 
-HazeShield combines real-time environmental monitoring with automated filtration to investigate how air quality affects plant growth and energy consumption.
+**Can intelligent air filtration protect indoor crops from transboundary haze?**
 
-`ESP32-S3` `PMS5003` `DHT22` `HEPA` `Automation`
+Developed as a project concept by **Team Verdanex** for the **Global Sustainability Challenge 2026**, HazeShield combines environmental sensing, automated air filtration and data logging to investigate the relationship between air quality, plant growth and energy consumption.
 
-| | |
-|:---|:---|
-| **Team** | Verdanex |
-| **Programme** | Global Sustainability Challenge 2026 |
-| **Domain** | Green Technology & Smart Agriculture |
-| **Estimated cost** | RM435 |
+<p align="center">
+  <a href="https://azridalimi.github.io/hazeshield-website/">
+    <img
+      src="./assets/hazeshield-prototype.png"
+      width="75%"
+      alt="HazeShield Indoor Farm prototype"
+    />
+  </a>
+  <br />
+  <sub>FIG. 01 — HAZESHIELD INDOOR FARM PROTOTYPE</sub>
+</p>
 
-**[Explore project ↗](https://azridalimi.github.io/hazeshield-website/)**
+<p align="center">
+  <img
+    src="./assets/hazeshield-metrics.svg"
+    width="100%"
+    alt="ESP32-S3 controller · PM2.5 monitoring · Estimated component cost RM435"
+  />
+</p>
+
+<p align="center">
+  <a href="https://azridalimi.github.io/hazeshield-website/">
+    <img
+      src="./assets/explore-project.svg"
+      width="240"
+      alt="Explore HazeShield Project"
+    />
+  </a>
+</p>
 
 <details>
-<summary><strong>Technical architecture & experimental design</strong></summary>
+<summary><strong>01 &nbsp; / &nbsp; Problem Statement</strong></summary>
 
 <br />
 
-#### The challenge
+Transboundary haze reduces the sunlight available for photosynthesis and introduces fine particulate matter into growing environments.
 
-Transboundary haze reduces available sunlight and introduces fine particulate matter into growing environments, potentially affecting crop development.
+HazeShield investigates whether sensor-driven air filtration can improve indoor growing conditions while managing energy consumption.
 
-#### System architecture
+</details>
+
+<details>
+<summary><strong>02 &nbsp; / &nbsp; System Architecture</strong></summary>
+
+<br />
+
+The ESP32-S3 acts as the central processing unit, collecting environmental readings and controlling airflow according to measured air quality.
 
 ```mermaid
-%%{init: {
-  "theme": "base",
-  "themeVariables": {
-    "primaryColor": "#101C2C",
-    "primaryTextColor": "#E2E8F0",
-    "primaryBorderColor": "#22D3EE",
-    "lineColor": "#60A5FA",
-    "secondaryColor": "#1E1B4B",
-    "tertiaryColor": "#0B1120",
-    "fontFamily": "monospace"
-  }
-}}%%
-
 flowchart LR
 
     A["PM2.5 Sensor"]
     B["Temperature & Humidity"]
-    C["ESP32-S3"]
+    C{{"ESP32-S3"}}
     D["Fan Controller"]
     E["HEPA Filtration"]
     F["Live Display"]
-    G["Data Logging"]
+    G[("Data Logging")]
 
     A --> C
     B --> C
@@ -128,52 +151,97 @@ flowchart LR
     C --> F
     C --> G
 
-    classDef sensor fill:#102A36,stroke:#22D3EE,color:#E2E8F0
-    classDef core fill:#1E1B4B,stroke:#A78BFA,color:#F1F5F9
-    classDef output fill:#102A28,stroke:#2DD4BF,color:#E2E8F0
+    classDef sensor fill:#102A36,stroke:#22D3EE,stroke-width:2px,color:#E2E8F0
+    classDef core fill:#1E1B4B,stroke:#A78BFA,stroke-width:2px,color:#F1F5F9
+    classDef output fill:#102A28,stroke:#2DD4BF,stroke-width:2px,color:#E2E8F0
+    classDef storage fill:#172554,stroke:#60A5FA,stroke-width:2px,color:#E2E8F0
 
     class A,B sensor
     class C core
-    class D,E,F,G output
+    class D,E,F output
+    class G storage
+
+    linkStyle default stroke:#60A5FA,stroke-width:2px
 ```
 
-#### Hardware
+</details>
+
+<details>
+<summary><strong>03 &nbsp; / &nbsp; Hardware Configuration</strong></summary>
+
+<br />
 
 | Component | Function |
 |:---|:---|
-| ESP32-S3 | Central processing |
-| PMS5003 | Particulate monitoring |
-| DHT22 | Temperature and humidity |
-| 12V 80mm Fan | Controlled airflow |
-| HEPA Filter | Particle filtration |
-| Live Display | Environmental readings |
-
-#### Experimental design
-
-The proposed evaluation compares three growing conditions:
-
-- Unfiltered environment
-- Fixed-speed filtration
-- Sensor-triggered automatic filtration
-
-Evaluation metrics include PM2.5 concentration, energy consumption,
-temperature, humidity, plant height and leaf count.
+| `ESP32-S3` | Central processing and automation |
+| `PMS5003` | PM2.5 particulate monitoring |
+| `DHT22` | Temperature and humidity |
+| `12V 80mm Fan` | Controlled airflow |
+| `HEPA Filter` | Particle filtration |
+| `Live Display` | Environmental readings |
 
 **Form factor:** Ø100 mm × 200 mm
 
+**Estimated component cost:** RM435
+
+</details>
+
+<details>
+<summary><strong>04 &nbsp; / &nbsp; Experimental Design</strong></summary>
+
+<br />
+
+The proposed evaluation compares three growing environments using a leafy crop such as lettuce.
+
+| Configuration | Filtration | Control |
+|:---|:---|:---|
+| Control | None | None |
+| Manual | HEPA | Fixed-speed fan |
+| Automated | HEPA | Sensor-triggered fan |
+
+#### Evaluation metrics
+
+- PM2.5 concentration
+- Energy consumption
+- Temperature and humidity
+- Plant height
+- Leaf count
+
+The objective is to evaluate whether automated filtration provides measurable benefits relative to its energy and component costs.
+
+</details>
+
+<details>
+<summary><strong>05 &nbsp; / &nbsp; Team & Programme</strong></summary>
+
+<br />
+
 <p align="center">
-  <img src="./assets/verdanex-logo.png" width="150" alt="Verdanex" />
-  <br />
-  <sub>Innovating Today, Greening Tomorrow.</sub>
+  <img
+    src="./assets/verdanex-logo.png"
+    width="180"
+    alt="Team Verdanex"
+  />
 </p>
+
+<p align="center">
+  <strong>VERDANEX</strong>
+  <br />
+  <em>Innovating Today, Greening Tomorrow.</em>
+</p>
+
+| | |
+|:---|:---|
+| Programme | Global Sustainability Challenge 2026 |
+| Institution | Universiti Teknologi Malaysia |
+| Domain | Green Technology Innovation |
+| Focus | Smart Agriculture & Environmental Monitoring |
 
 </details>
 
 <br />
 
----
-
-<br />
+<!-- ────────── PROJECT 002 / AEROVISION ────────── -->
 
 ### 02 / AeroVision — AV-INOFARMING
 
