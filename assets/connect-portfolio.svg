@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="590" height="126"
+     viewBox="0 0 590 126">
+
+  <defs>
+
+    <linearGradient id="bg">
+
+      <stop offset="0%" stop-color="#0B2332"/>
+      <stop offset="100%" stop-color="#0B1120"/>
+
+    </linearGradient>
+
+    <linearGradient id="border">
+
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+
+    </linearGradient>
+
+    <linearGradient id="scan">
+
+      <stop offset="0%"
+            stop-color="#67E8F9"
+            stop-opacity="0"/>
+
+      <stop offset="50%"
+            stop-color="#67E8F9"/>
+
+      <stop offset="100%"
+            stop-color="#67E8F9"
+            stop-opacity="0"/>
+
+    </linearGradient>
+
+    <clipPath id="clip">
+
+      <rect x="2" y="2"
+            width="586" height="122"
+            rx="19"/>
+
+    </clipPath>
+
+  </defs>
+
+  <!-- Background -->
+
+  <rect x="2" y="2"
+        width="586" height="122"
+        rx="19"
+        fill="url(#bg)"
+        stroke="url(#border)"
+        stroke-width="1.5"/>
+
+  <!-- Icon container -->
+
+  <rect x="26" y="25"
+        width="76" height="76"
+        rx="17"
+        fill="#0C3042"
+        stroke="#22D3EE"
+        stroke-opacity=".45"/>
+
+  <!-- Animated portfolio icon -->
+
+  <g transform="translate(64 63)">
+
+    <path d="M0 -23 L23 0 L0 23 L-23 0 Z"
+          fill="none"
+          stroke="#67E8F9"
+          stroke-width="2.5"/>
+
+    <path d="M0 -12 L12 0 L0 12 L-12 0 Z"
+          fill="#22D3EE">
+
+      <animate attributeName="opacity"
+               values="1;.35;1"
+               dur="3s"
+               repeatCount="indefinite"/>
+
+    </path>
+
+    <circle r="29"
+            fill="none"
+            stroke="#67E8F9"
+            stroke-opacity=".5"
+            stroke-dasharray="8 12">
+
+      <animateTransform
+        attributeName="transform"
+        type="rotate"
+        from="0"
+        to="360"
+        dur="18s"
+        repeatCount="indefinite"/>
+
+    </circle>
+
+  </g>
+
+  <!-- Button title -->
+
+  <text x="128" y="57"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="30"
+        font-weight="bold"
+        letter-spacing="3"
+        fill="#F1F5F9">PORTFOLIO</text>
+
+  <text x="129" y="87"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="21"
+        fill="#94A3B8">Explore my work</text>
+
+  <!-- Arrow -->
+
+  <g fill="none"
+     stroke="#67E8F9"
+     stroke-width="3.5"
+     stroke-linecap="round"
+     stroke-linejoin="round">
+
+    <path d="M516 78 L548 46"/>
+
+    <path d="M520 46 H548 V74"/>
+
+  </g>
+
+  <!-- Moving light accent -->
+
+  <g clip-path="url(#clip)">
+
+    <rect x="0" y="2"
+          width="125" height="3"
+          fill="url(#scan)">
+
+      <animate attributeName="x"
+               from="-125"
+               to="590"
+               dur="5s"
+               repeatCount="indefinite"/>
+
+    </rect>
+
+  </g>
+
+</svg>
