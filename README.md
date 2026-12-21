@@ -984,7 +984,48 @@ Recipient of the MNRB Scholarship Fund, supporting my academic journey in Comput
 
 <br />
 
-#### Contribution Activity
+<!-- ═══════════ 06 GITHUB TELEMETRY ═══════════ -->
+
+<p align="center">
+  <img
+    src="./assets/section-telemetry.svg"
+    width="100%"
+    alt="06 — GitHub Telemetry"
+  />
+</p>
+
+An automated overview of my development activity, generated using **Python, GitHub API and GitHub Actions**.
+
+<!-- ────────── DEVELOPER OVERVIEW ────────── -->
+
+<p align="center">
+  <img
+    src="./assets/telemetry.svg"
+    width="100%"
+    alt="GitHub developer overview and 30-day contribution activity"
+  />
+</p>
+
+<!-- ────────── ANALYTICS DASHBOARD ────────── -->
+
+<p align="center">
+  <img
+    src="./assets/languages.svg"
+    width="49%"
+    alt="Programming language distribution by code size"
+  />
+  <img
+    src="./assets/streak.svg"
+    width="49%"
+    alt="Contribution streak and active days over the last 365 days"
+  />
+</p>
+
+<!-- ────────── CONTRIBUTION MATRIX ────────── -->
+
+<p align="center">
+  <sub>━━━━━━━━━━ &nbsp; CONTRIBUTION MATRIX &nbsp; ━━━━━━━━━━</sub>
+</p>
 
 <p align="center">
   <picture>
@@ -1000,21 +1041,64 @@ Recipient of the MNRB Scholarship Fund, supporting my academic journey in Comput
   </picture>
 </p>
 
+<!-- ────────── AUTOMATED ACTIVITY LOG ────────── -->
+
 <details>
-<summary><strong>Recent development activity</strong></summary>
+<summary><strong>01 &nbsp; / &nbsp; Recent Development Activity</strong></summary>
 
 <br />
 
 <!--START_SECTION:activity-->
-1. Closed issue [#1](https://github.com/azridalimi/azridalimi.github.io/issues/1) in [azridalimi.github.io](https://github.com/azridalimi/azridalimi.github.io)
-2. Assigned issue [#1](https://github.com/azridalimi/azridalimi.github.io/issues/1) in [azridalimi.github.io](https://github.com/azridalimi/azridalimi.github.io)
-3. Opened issue [#1](https://github.com/azridalimi/azridalimi.github.io/issues/1) in [azridalimi.github.io](https://github.com/azridalimi/azridalimi.github.io)
-4. Merged PR [#2](https://github.com/azridalimi/SCSE-1013/pull/2) in [SCSE-1013](https://github.com/azridalimi/SCSE-1013)
 <!--END_SECTION:activity-->
 
 <sub>Automatically generated from public GitHub activity.</sub>
 
 </details>
+
+<!-- ────────── DATA PIPELINE ────────── -->
+
+<details>
+<summary><strong>02 &nbsp; / &nbsp; Behind the Dashboard</strong></summary>
+
+<br />
+
+This dashboard is generated through a scheduled data pipeline built directly into my GitHub profile repository.
+
+#### Pipeline Architecture
+
+| Stage | Technology | Function |
+|:---|:---|:---|
+| Extract | GitHub REST API | Retrieve public profile metrics |
+| Extract | GitHub GraphQL API | Retrieve contributions and repository data |
+| Transform | Python | Aggregate and calculate statistics |
+| Visualise | SVG | Generate custom analytics dashboards |
+| Automate | GitHub Actions | Schedule updates and publish assets |
+
+#### Data Sources
+
+- Public repository count
+- Stars across owned public non-fork repositories
+- GitHub contribution calendar
+- Programming language distribution by code size
+- Contribution streaks within a rolling 365-day window
+
+The language chart represents code distribution, not proficiency.
+
+#### Implementation
+
+- [Python Analytics Engine](./scripts/generate_telemetry.py)
+- [Automation Workflow](./.github/workflows/telemetry.yml)
+- [Workflow Runs](https://github.com/azridalimi/azridalimi/actions/workflows/telemetry.yml)
+
+</details>
+
+<p align="center">
+  <sub>
+    PYTHON &nbsp; / &nbsp; GITHUB API &nbsp; / &nbsp; GITHUB ACTIONS
+  </sub>
+  <br />
+  <sub>Scheduled refresh every six hours</sub>
+</p>
 
 <br />
 
