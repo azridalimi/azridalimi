@@ -1,0 +1,443 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="530"
+     viewBox="0 0 1200 530">
+
+  <defs>
+
+    <!-- Background -->
+
+    <linearGradient id="background"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="100%">
+
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="50%" stop-color="#070A12"/>
+      <stop offset="100%" stop-color="#101027"/>
+
+    </linearGradient>
+
+    <!-- Primary gradient -->
+
+    <linearGradient id="primary">
+
+      <stop offset="0%" stop-color="#67E8F9"/>
+      <stop offset="50%" stop-color="#60A5FA"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+
+    </linearGradient>
+
+    <!-- Animated title gradient -->
+
+    <linearGradient id="headline"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="0%">
+
+      <stop offset="0%" stop-color="#67E8F9">
+
+        <animate attributeName="stop-color"
+                 values="#67E8F9;#A78BFA;#67E8F9"
+                 dur="9s"
+                 repeatCount="indefinite"/>
+
+      </stop>
+
+      <stop offset="50%" stop-color="#60A5FA"/>
+
+      <stop offset="100%" stop-color="#A78BFA">
+
+        <animate attributeName="stop-color"
+                 values="#A78BFA;#67E8F9;#A78BFA"
+                 dur="9s"
+                 repeatCount="indefinite"/>
+
+      </stop>
+
+    </linearGradient>
+
+    <!-- Ambient lights -->
+
+    <radialGradient id="cyanLight">
+
+      <stop offset="0%"
+            stop-color="#06B6D4"
+            stop-opacity=".19"/>
+
+      <stop offset="100%"
+            stop-color="#06B6D4"
+            stop-opacity="0"/>
+
+    </radialGradient>
+
+    <radialGradient id="violetLight">
+
+      <stop offset="0%"
+            stop-color="#8B5CF6"
+            stop-opacity=".17"/>
+
+      <stop offset="100%"
+            stop-color="#8B5CF6"
+            stop-opacity="0"/>
+
+    </radialGradient>
+
+    <!-- Engineering grid -->
+
+    <pattern id="grid"
+             width="42" height="42"
+             patternUnits="userSpaceOnUse">
+
+      <path d="M42 0 H0 V42"
+            fill="none"
+            stroke="#334155"
+            stroke-width=".8"
+            opacity=".28"/>
+
+    </pattern>
+
+    <!-- Horizontal separator -->
+
+    <linearGradient id="separator">
+
+      <stop offset="0%"
+            stop-color="#22D3EE"
+            stop-opacity="0"/>
+
+      <stop offset="50%"
+            stop-color="#60A5FA"
+            stop-opacity=".65"/>
+
+      <stop offset="100%"
+            stop-color="#A78BFA"
+            stop-opacity="0"/>
+
+    </linearGradient>
+
+    <clipPath id="panel">
+
+      <rect x="2" y="2"
+            width="1196" height="526"
+            rx="25"/>
+
+    </clipPath>
+
+  </defs>
+
+  <!-- Main panel -->
+
+  <g clip-path="url(#panel)">
+
+    <rect width="1200" height="530"
+          fill="url(#background)"/>
+
+    <rect width="1200" height="530"
+          fill="url(#grid)"/>
+
+    <!-- Ambient animation -->
+
+    <ellipse cx="420" cy="190"
+             rx="490" ry="330"
+             fill="url(#cyanLight)">
+
+      <animate attributeName="cx"
+               values="420;520;420"
+               dur="14s"
+               repeatCount="indefinite"/>
+
+    </ellipse>
+
+    <ellipse cx="810" cy="300"
+             rx="490" ry="350"
+             fill="url(#violetLight)">
+
+      <animate attributeName="cx"
+               values="810;710;810"
+               dur="16s"
+               repeatCount="indefinite"/>
+
+    </ellipse>
+
+    <!-- Header metadata -->
+
+    <g font-family="monospace"
+       font-size="15"
+       letter-spacing="2">
+
+      <text x="42" y="46"
+            fill="#94A3B8">AZR / COMMUNICATION</text>
+
+      <text x="1158" y="46"
+            text-anchor="end"
+            fill="#94A3B8">FIG. 07</text>
+
+    </g>
+
+    <!-- Decorative signal paths -->
+
+    <g fill="none" stroke-width="1.5">
+
+      <path d="M0 160 H180 L210 130 H350 L370 150 H490"
+            stroke="#22D3EE"
+            stroke-opacity=".25"/>
+
+      <path d="M1200 160 H1020 L990 130 H850 L830 150 H710"
+            stroke="#A78BFA"
+            stroke-opacity=".25"/>
+
+      <path d="M0 380 H130 L170 340 H260"
+            stroke="#60A5FA"
+            stroke-opacity=".18"/>
+
+      <path d="M1200 380 H1070 L1030 340 H940"
+            stroke="#A78BFA"
+            stroke-opacity=".18"/>
+
+    </g>
+
+    <!-- Travelling data packets -->
+
+    <circle r="4" fill="#67E8F9">
+
+      <animateMotion
+        path="M0 160 H180 L210 130 H350 L370 150 H490"
+        dur="5s"
+        repeatCount="indefinite"/>
+
+    </circle>
+
+    <circle r="4" fill="#C4B5FD">
+
+      <animateMotion
+        path="M1200 160 H1020 L990 130 H850 L830 150 H710"
+        dur="5s"
+        begin="1.5s"
+        repeatCount="indefinite"/>
+
+    </circle>
+
+    <!-- Communication core -->
+
+    <g transform="translate(600 143)">
+
+      <!-- Static rings -->
+
+      <circle r="92"
+              fill="none"
+              stroke="#334155"
+              stroke-width="1"
+              stroke-dasharray="2 8"/>
+
+      <circle r="71"
+              fill="none"
+              stroke="#60A5FA"
+              stroke-opacity=".28"/>
+
+      <!-- Signal pulse -->
+
+      <circle r="35"
+              fill="none"
+              stroke="#22D3EE"
+              stroke-width="1.5">
+
+        <animate attributeName="r"
+                 values="35;98"
+                 dur="4s"
+                 repeatCount="indefinite"/>
+
+        <animate attributeName="opacity"
+                 values=".8;0"
+                 dur="4s"
+                 repeatCount="indefinite"/>
+
+      </circle>
+
+      <circle r="35"
+              fill="none"
+              stroke="#A78BFA"
+              stroke-width="1.5">
+
+        <animate attributeName="r"
+                 values="35;98"
+                 dur="4s"
+                 begin="2s"
+                 repeatCount="indefinite"/>
+
+        <animate attributeName="opacity"
+                 values=".8;0"
+                 dur="4s"
+                 begin="2s"
+                 repeatCount="indefinite"/>
+
+      </circle>
+
+      <!-- Rotating orbit -->
+
+      <g>
+
+        <animateTransform
+          attributeName="transform"
+          type="rotate"
+          from="0"
+          to="360"
+          dur="22s"
+          repeatCount="indefinite"/>
+
+        <circle r="58"
+                fill="none"
+                stroke="url(#primary)"
+                stroke-width="2"
+                stroke-dasharray="72 25 12 32"/>
+
+        <circle cx="58" cy="0"
+                r="4" fill="#67E8F9"/>
+
+        <circle cx="-58" cy="0"
+                r="4" fill="#A78BFA"/>
+
+      </g>
+
+      <!-- Inner core -->
+
+      <circle r="36"
+              fill="#0B1728"
+              stroke="url(#primary)"
+              stroke-width="1.8"/>
+
+      <path d="M0 -19 L19 0 L0 19 L-19 0 Z"
+            fill="none"
+            stroke="url(#primary)"
+            stroke-width="3"/>
+
+      <path d="M0 -9 L9 0 L0 9 L-9 0 Z"
+            fill="#67E8F9">
+
+        <animate attributeName="opacity"
+                 values="1;.4;1"
+                 dur="3s"
+                 repeatCount="indefinite"/>
+
+      </path>
+
+    </g>
+
+    <!-- Floating particles -->
+
+    <g fill="#67E8F9">
+
+      <circle cx="105" cy="100" r="2">
+
+        <animate attributeName="opacity"
+                 values=".2;1;.2"
+                 dur="3s"
+                 repeatCount="indefinite"/>
+
+      </circle>
+
+      <circle cx="300" cy="230" r="2"/>
+
+      <circle cx="190" cy="290" r="2.5"/>
+
+      <circle cx="415" cy="70" r="1.8"/>
+
+      <circle cx="90" cy="420" r="2"/>
+
+    </g>
+
+    <g fill="#A78BFA">
+
+      <circle cx="1095" cy="100" r="2"/>
+
+      <circle cx="900" cy="230" r="2">
+
+        <animate attributeName="opacity"
+                 values=".2;1;.2"
+                 dur="4s"
+                 repeatCount="indefinite"/>
+
+      </circle>
+
+      <circle cx="1010" cy="290" r="2.5"/>
+
+      <circle cx="785" cy="70" r="1.8"/>
+
+      <circle cx="1110" cy="420" r="2"/>
+
+    </g>
+
+    <!-- Main headline -->
+
+    <g text-anchor="middle"
+       font-family="Arial, Helvetica, sans-serif"
+       font-weight="bold">
+
+      <text x="600" y="300"
+            font-size="65"
+            letter-spacing="5"
+            fill="#F1F5F9">LET'S BUILD</text>
+
+      <text x="600" y="377"
+            font-size="85"
+            letter-spacing="4"
+            fill="url(#headline)">SOMETHING.</text>
+
+    </g>
+
+    <!-- Technical descriptor -->
+
+    <text x="600" y="418"
+          text-anchor="middle"
+          font-family="monospace"
+          font-size="17"
+          letter-spacing="4"
+          fill="#94A3B8">DATA / TECHNOLOGY / INNOVATION</text>
+
+    <!-- Divider -->
+
+    <path d="M100 451 H1100"
+          stroke="url(#separator)"
+          stroke-width="1.5"/>
+
+    <!-- Bottom metadata -->
+
+    <g font-family="monospace"
+       font-size="16"
+       letter-spacing="2">
+
+      <text x="60" y="490"
+            fill="#67E8F9">01 / COLLABORATION</text>
+
+      <text x="1140" y="490"
+            text-anchor="end"
+            fill="#A78BFA">02 / CONVERSATION</text>
+
+    </g>
+
+    <!-- Decorative waveform -->
+
+    <path d="M515 484 H540 L550 476 L560 492 L570 468
+             L580 498 L590 478 L600 488 L610 470
+             L620 494 L630 478 L640 484 H685"
+          fill="none"
+          stroke="url(#primary)"
+          stroke-width="2"
+          stroke-linejoin="round"
+          stroke-linecap="round">
+
+      <animate attributeName="opacity"
+               values=".4;1;.4"
+               dur="3s"
+               repeatCount="indefinite"/>
+
+    </path>
+
+  </g>
+
+  <!-- Outer frame -->
+
+  <rect x="2" y="2"
+        width="1196" height="526"
+        rx="25"
+        fill="none"
+        stroke="#334155"
+        stroke-width="1.5"/>
+
+</svg>
