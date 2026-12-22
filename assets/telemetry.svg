@@ -132,7 +132,7 @@
         font-size="48"
         font-weight="700"
         text-anchor="start"
-        fill="#2DD4BF">25</text>
+        fill="#2DD4BF">26</text>
 
   <line x1="35" y1="192"
         x2="1165" y2="192"
@@ -309,5 +309,5 @@
         font-size="14"
         font-weight="400"
         text-anchor="end"
-        fill="#94A3B8">UPDATED 22 DEC 2026 · 06:48 UTC</text>
+        fill="#94A3B8">UPDATED 22 DEC 2026 · 19:24 UTC</text>
 </svg>
