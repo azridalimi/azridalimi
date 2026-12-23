@@ -90,7 +90,7 @@
         font-size="42"
         font-weight="700"
         text-anchor="middle"
-        fill="#F1F5F9">2</text>
+        fill="#F1F5F9">0</text>
 
   <text x="145" y="221"
         font-family="monospace"
@@ -111,7 +111,7 @@
         font-size="25"
         font-weight="700"
         text-anchor="start"
-        fill="#2DD4BF">2 days</text>
+        fill="#2DD4BF">0 days</text>
 
   <text x="265" y="172"
         font-family="monospace"
