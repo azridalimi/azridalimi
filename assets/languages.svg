@@ -67,7 +67,7 @@
           fill="none"
           stroke="#22D3EE"
           stroke-width="24"
-          stroke-dasharray="282.622 264.016"
+          stroke-dasharray="274.975 271.662"
           stroke-dashoffset="0.000"
           transform="rotate(-90 145 193)"/>
 
@@ -86,14 +86,14 @@
         font-size="16"
         font-weight="400"
         text-anchor="end"
-        fill="#22D3EE">51.7%</text>
+        fill="#22D3EE">50.3%</text>
 
   <circle cx="145" cy="193" r="87"
           fill="none"
           stroke="#A78BFA"
           stroke-width="24"
-          stroke-dasharray="145.584 401.053"
-          stroke-dashoffset="-282.622"
+          stroke-dasharray="156.435 390.202"
+          stroke-dashoffset="-274.975"
           transform="rotate(-90 145 193)"/>
 
   <circle cx="276" cy="136"
@@ -111,14 +111,14 @@
         font-size="16"
         font-weight="400"
         text-anchor="end"
-        fill="#A78BFA">26.6%</text>
+        fill="#A78BFA">28.6%</text>
 
   <circle cx="145" cy="193" r="87"
           fill="none"
           stroke="#2DD4BF"
           stroke-width="24"
-          stroke-dasharray="67.156 479.481"
-          stroke-dashoffset="-428.206"
+          stroke-dasharray="65.339 481.298"
+          stroke-dashoffset="-431.410"
           transform="rotate(-90 145 193)"/>
 
   <circle cx="276" cy="170"
@@ -136,14 +136,14 @@
         font-size="16"
         font-weight="400"
         text-anchor="end"
-        fill="#2DD4BF">12.3%</text>
+        fill="#2DD4BF">12.0%</text>
 
   <circle cx="145" cy="193" r="87"
           fill="none"
           stroke="#60A5FA"
           stroke-width="24"
-          stroke-dasharray="26.571 520.066"
-          stroke-dashoffset="-495.362"
+          stroke-dasharray="25.852 520.785"
+          stroke-dashoffset="-496.749"
           transform="rotate(-90 145 193)"/>
 
   <circle cx="276" cy="204"
@@ -161,14 +161,14 @@
         font-size="16"
         font-weight="400"
         text-anchor="end"
-        fill="#60A5FA">4.9%</text>
+        fill="#60A5FA">4.7%</text>
 
   <circle cx="145" cy="193" r="87"
           fill="none"
           stroke="#FBBF24"
           stroke-width="24"
-          stroke-dasharray="12.442 534.195"
-          stroke-dashoffset="-521.933"
+          stroke-dasharray="12.106 534.532"
+          stroke-dashoffset="-522.602"
           transform="rotate(-90 145 193)"/>
 
   <circle cx="276" cy="238"
@@ -186,14 +186,14 @@
         font-size="16"
         font-weight="400"
         text-anchor="end"
-        fill="#FBBF24">2.3%</text>
+        fill="#FBBF24">2.2%</text>
 
   <circle cx="145" cy="193" r="87"
           fill="none"
           stroke="#FB7185"
           stroke-width="24"
-          stroke-dasharray="12.262 534.376"
-          stroke-dashoffset="-534.376"
+          stroke-dasharray="11.930 534.707"
+          stroke-dashoffset="-534.707"
           transform="rotate(-90 145 193)"/>
 
   <circle cx="276" cy="272"
